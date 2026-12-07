@@ -2,19 +2,10 @@ name: Ephemeride quotidienne
 
 on:
   schedule:
-    # Heure d'été :
-    # 03:00 UTC correspond à 05:00 à Cannes
     - cron: "0 3 * * *"
-
-    # Heure d'hiver :
-    # 04:00 UTC correspond à 05:00 à Cannes
     - cron: "0 4 * * *"
-
-    # Tentatives de secours à 05:15, heure de Cannes
     - cron: "15 3 * * *"
     - cron: "15 4 * * *"
-
-  # Permet de lancer manuellement le workflow
   workflow_dispatch:
 
 permissions:
@@ -27,105 +18,56 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-
     steps:
-      # ------------------------------------------------------
-      # 1. Récupération du dépôt
-      # ------------------------------------------------------
-
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      # ------------------------------------------------------
-      # 2. Installation de Python
-      # ------------------------------------------------------
-
       - name: Install Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: "pip"
-
-      # ------------------------------------------------------
-      # 3. Vérification de l'autorisation d'exécution
-      # ------------------------------------------------------
+          cache: pip
 
       - name: Gate 05:00 Europe/Paris and prevent duplicates
         id: gate
         shell: bash
         run: |
           LOCAL_HOUR=$(TZ=Europe/Paris date +%H)
-          LOCAL_TIME=$(TZ=Europe/Paris date +%H:%M)
           TODAY=$(TZ=Europe/Paris date +%F)
           ARCHIVE_FILE="docs/archives/$TODAY.html"
-
-          echo "Type de lancement : ${{ github.event_name }}"
-          echo "Date locale : $TODAY"
-          echo "Heure locale : $LOCAL_TIME"
-          echo "Archive recherchée : $ARCHIVE_FILE"
-
+          echo "Event: ${{ github.event_name }}"
+          echo "Paris time: $(TZ=Europe/Paris date +%H:%M)"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "Lancement manuel détecté."
-            echo "La génération et les notifications sont forcées."
             echo "run=true" >> "$GITHUB_OUTPUT"
-
           elif [ "$LOCAL_HOUR" = "05" ] && [ ! -f "$ARCHIVE_FILE" ]; then
-            echo "Lancement automatique autorisé à 05:00."
-            echo "Aucune archive n'existe encore pour aujourd'hui."
             echo "run=true" >> "$GITHUB_OUTPUT"
-
           else
-            echo "Génération automatique ignorée."
-            echo "Raison : mauvaise heure ou archive déjà existante."
             echo "run=false" >> "$GITHUB_OUTPUT"
           fi
 
-      # ------------------------------------------------------
-      # 4. Installation des dépendances Python
-      # ------------------------------------------------------
-
       - name: Install dependencies
         if: steps.gate.outputs.run == 'true'
-        run: |
-          python -m pip install --upgrade pip
-          python -m pip install -r requirements.txt
-
-      # ------------------------------------------------------
-      # 5. Vérification de la syntaxe du script
-      # ------------------------------------------------------
+        run: python -m pip install -r requirements.txt
 
       - name: Validate Python script
         if: steps.gate.outputs.run == 'true'
-        run: |
-          python -m py_compile generate_ephemeride.py
-
-      # ------------------------------------------------------
-      # 6. Génération et envoi des notifications
-      # ------------------------------------------------------
+        run: python -m py_compile generate_ephemeride.py
 
       - name: Generate and notify
         if: steps.gate.outputs.run == 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
-
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
-
-        run: |
-          python generate_ephemeride.py
-
-      # ------------------------------------------------------
-      # 7. Publication de la page générée
-      # ------------------------------------------------------
+        run: python generate_ephemeride.py
 
       - name: Publish generated page
         if: steps.gate.outputs.run == 'true'
@@ -133,31 +75,21 @@ jobs:
         run: |
           git config user.name "Ephemeride Bot"
           git config user.email "actions@users.noreply.github.com"
-
           git add docs/
-
           if git diff --cached --quiet; then
-            echo "Aucune modification de la page à publier."
+            echo "No generated changes to publish."
           else
-            TODAY=$(TZ=Europe/Paris date +%F)
-
-            git commit -m "Ephemeride $TODAY"
+            git commit -m "Ephemeride $(TZ=Europe/Paris date +%F)"
+            git pull --rebase origin main
             git push origin main
-
-            echo "Page et archive publiées avec succès."
           fi
-
-      # ------------------------------------------------------
-      # 8. Résumé de l'exécution
-      # ------------------------------------------------------
 
       - name: Workflow summary
         if: always()
         shell: bash
         run: |
           echo "## Résultat de l'éphéméride" >> "$GITHUB_STEP_SUMMARY"
-          echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "- Date : $(TZ=Europe/Paris date +%d/%m/%Y)" >> "$GITHUB_STEP_SUMMARY"
           echo "- Heure : $(TZ=Europe/Paris date +%H:%M)" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Type de lancement : ${{ github.event_name }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Type : ${{ github.event_name }}" >> "$GITHUB_STEP_SUMMARY"
           echo "- Génération autorisée : ${{ steps.gate.outputs.run }}" >> "$GITHUB_STEP_SUMMARY"
