@@ -1,32 +1,46 @@
 name: Ephemeride quotidienne
+
 on:
   schedule:
-    # Deux passages UTC couvrent 05:00 Cannes en heure d'été et d'hiver.
+    # Heure d'été : 03:00 UTC = 05:00 à Cannes
     - cron: "0 3 * * *"
+
+    # Heure d'hiver : 04:00 UTC = 05:00 à Cannes
     - cron: "0 4 * * *"
-    # Secours 15 minutes plus tard; le verrou local évite les doublons.
+
+    # Tentatives de secours 15 minutes plus tard
     - cron: "15 3 * * *"
     - cron: "15 4 * * *"
+
   workflow_dispatch:
+
 permissions:
   contents: write
+
 concurrency:
   group: ephemeride-daily
   cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Gate 05:00 Europe/Paris and prevent duplicates
         id: gate
         shell: bash
         run: |
           LOCAL_HOUR=$(TZ=Europe/Paris date +%H)
           TODAY=$(TZ=Europe/Paris date +%F)
+
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           elif [ "$LOCAL_HOUR" = "05" ] && [ ! -f "docs/archives/$TODAY.html" ]; then
@@ -34,7 +48,8 @@ jobs:
           else
             echo "run=false" >> "$GITHUB_OUTPUT"
           fi
-                  - name: Install dependencies
+
+      - name: Install dependencies
         if: steps.gate.outputs.run == 'true'
         run: pip install -r requirements.txt
 
