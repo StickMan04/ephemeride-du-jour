@@ -47,18 +47,34 @@ def format_daylight_difference(seconds):
     return f"{sign} {value} par rapport à la veille"
 
 
-def translate_moon_phase(phase):
-    translations = {"New Moon":"Nouvelle lune","Waxing Crescent":"Premier croissant","First Quarter":"Premier quartier","Waxing Gibbous":"Lune gibbeuse croissante","Full Moon":"Pleine lune","Waning Gibbous":"Lune gibbeuse décroissante","Last Quarter":"Dernier quartier","Third Quarter":"Dernier quartier","Waning Crescent":"Dernier croissant"}
-    return translations.get(phase, phase or "Indisponible")
+def moon_phase_from_illumination(today_illumination, tomorrow_illumination):
+    """Détermine la phase selon l'éclairement et son évolution."""
+    today_illumination = float(today_illumination)
+    tomorrow_illumination = float(tomorrow_illumination)
+    growing = tomorrow_illumination > today_illumination
+
+    if today_illumination <= 0.5:
+        return "Nouvelle lune"
+    if today_illumination >= 99.5:
+        return "Pleine lune"
+    if 47.0 <= today_illumination <= 53.0:
+        return "Premier quartier" if growing else "Dernier quartier"
+    if growing:
+        return "Premier croissant" if today_illumination < 50.0 else "Lune gibbeuse croissante"
+    return "Dernier croissant" if today_illumination < 50.0 else "Lune gibbeuse décroissante"
 
 
 def sun_and_moon_data():
     yesterday = TODAY - timedelta(days=1)
+    tomorrow = TODAY + timedelta(days=1)
     try:
         today_data = get_json("https://api.sunrise-sunset.org/v2", params={"lat":CFG["latitude"],"lng":CFG["longitude"],"date":TODAY.isoformat(),"tz":CFG["timezone"]}, timeout=30)
         yesterday_data = get_json("https://api.sunrise-sunset.org/v2", params={"lat":CFG["latitude"],"lng":CFG["longitude"],"date":yesterday.isoformat(),"tz":CFG["timezone"]}, timeout=30)
+        tomorrow_data = get_json("https://api.sunrise-sunset.org/v2", params={"lat":CFG["latitude"],"lng":CFG["longitude"],"date":tomorrow.isoformat(),"tz":CFG["timezone"]}, timeout=30)
         today_length = int(today_data["day_length"]); yesterday_length = int(yesterday_data["day_length"])
-        return {"sunrise":datetime.fromisoformat(today_data["sunrise"]).strftime("%H h %M"),"sunset":datetime.fromisoformat(today_data["sunset"]).strftime("%H h %M"),"day_length":format_duration(today_length),"daylight_difference":format_daylight_difference(today_length-yesterday_length),"moon_phase":translate_moon_phase(today_data.get("moon_phase")),"moon_illumination":float(today_data.get("moon_illumination",0))}
+        today_illumination = float(today_data.get("moon_illumination", 0))
+        tomorrow_illumination = float(tomorrow_data.get("moon_illumination", 0))
+        return {"sunrise":datetime.fromisoformat(today_data["sunrise"]).strftime("%H h %M"),"sunset":datetime.fromisoformat(today_data["sunset"]).strftime("%H h %M"),"day_length":format_duration(today_length),"daylight_difference":format_daylight_difference(today_length-yesterday_length),"moon_phase":moon_phase_from_illumination(today_illumination, tomorrow_illumination),"moon_illumination":today_illumination}
     except Exception as exc:
         print(f"Soleil et Lune : récupération impossible : {exc}")
         return {"sunrise":"indisponible","sunset":"indisponible","day_length":"indisponible","daylight_difference":"comparaison indisponible","moon_phase":"indisponible","moon_illumination":0.0}
@@ -158,7 +174,7 @@ TEMPLATE=Template(r'''<!doctype html><html lang="fr"><head><meta charset="utf-8"
 <article class="card"><h2>💬 Dicton du jour</h2><p>« {{ dicton }} »</p></article>
 <article class="card"><h2>📖 Proverbe du jour</h2><p>« {{ proverbe }} »</p></article>
 <article class="card"><h2>🌅 Soleil à {{ city }}</h2><p>Lever : <b>{{ sunrise }}</b><br>Coucher : <b>{{ sunset }}</b><br>Durée d’ensoleillement : <b>{{ day_length }}</b><br><span class="source">{{ daylight_difference }}</span></p></article>
-<article class="card"><h2>🌙 Phase lunaire</h2><p><b>{{ moon_phase }}</b><br>Illumination : <b>{{ moon_illumination_text }} %</b></p></article>
+<article class="card"><h2>🌙 Phase lunaire</h2><p><b>{{ moon_phase }}</b><br>Pleine à : <b>{{ moon_illumination_text }} %</b></p></article>
 <article class="card"><h2>📜 Ce jour dans l’Histoire</h2><p>{{ event }}</p>{% if event_url %}<a href="{{ event_url }}">En savoir plus</a>{% endif %}</article>
 {% if celebrations %}<article class="card"><h2>🥳 Que célèbre-t-on aujourd’hui ?</h2><ul>{% for c in celebrations %}<li>{{ c }}</li>{% endfor %}</ul></article>{% endif %}
 <article class="card"><h2>{{ emoji }} Signe astrologique</h2><p class="big">{{ sign }}</p><p>{{ decan }}{% if decan == 1 %}er{% else %}e{% endif %} décan</p></article>
@@ -175,7 +191,7 @@ if ctx["celebrations"]:
 summary=(f"🌞 L’ÉPHÉMÉRIDE DU JOUR\n\n📅 {ctx['full_date']}\nSemaine {ctx['week']} • {day_of_year}ᵉ jour de l’année\n\n"
  f"⌛ {remaining} jour{'s' if remaining != 1 else ''} avant la fin de l’année\n\n🎉 Nous fêtons {ctx['saints']}\n\n💬 Dicton du jour : « {ctx['dicton']} »\n\n"
  f"📖 Proverbe du jour : « {proverbe_today} »\n\n🌅 Soleil à Cannes\nLever : {sunrise}\nCoucher : {sunset}\n"
- f"Durée d’ensoleillement : {day_length}\n{daylight_difference}\n\n🌙 Phase lunaire : {moon_phase}\nIllumination : {moon_illumination_text} %\n\n"
+ f"Durée d’ensoleillement : {day_length}\n{daylight_difference}\n\n🌙 Phase lunaire : {moon_phase}\nPleine à : {moon_illumination_text} %\n\n"
  f"📜 Événement historique : {event}\n{celebration_section}\n{emoji} Les personnes nées ce jour sont du signe du {sign}, {decan}{'er' if decan==1 else 'e'} décan.")
 
 # Telegram notification
