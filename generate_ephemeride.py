@@ -108,6 +108,28 @@ summary=(f"🌞 *L’éphéméride du jour*\n\n📅 {ctx['full_date']}\nSemaine 
  f"🌅 Cannes : {sunrise} / {sunset}\n📜 {event}\n🥳 {'; '.join(ctx['celebrations'])}\n"
  f"{emoji} {sign} · {decan}{'er' if decan==1 else 'e'} décan\n\n🔗 {CFG['site_url']}")
 
+# Telegram notification
+telegram_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+telegram_chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+
+if telegram_token and telegram_chat_id:
+    try:
+        response = requests.post(
+            f"https://api.telegram.org/bot{telegram_token}/sendMessage",
+            data={
+                "chat_id": telegram_chat_id,
+                "text": summary,
+                "disable_web_page_preview": True
+            },
+            timeout=30
+        )
+        response.raise_for_status()
+        print("Telegram: sent")
+    except Exception as exc:
+        print(f"Telegram: failed: {exc}")
+else:
+    print("Telegram: secrets not configured")
+
 # WhatsApp: failure never blocks site generation or backup email.
 phone=os.getenv('CALLMEBOT_PHONE','').strip(); key=os.getenv('CALLMEBOT_APIKEY','').strip()
 if phone and key:
