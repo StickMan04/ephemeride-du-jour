@@ -1,0 +1,9 @@
+{
+  "ville": "Cannes",
+  "latitude": 43.5528,
+  "longitude": 7.0174,
+  "timezone": "Europe/Paris",
+  "site_title": "L'Éphéméride du jour",
+  "site_url": "https://StickMan04.github.io/ephemeride-du-jour/",
+  "notification_hour": 5
+}
