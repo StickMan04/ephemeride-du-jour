@@ -146,7 +146,6 @@ def zodiac(d: date):
     return '♑','Capricorne',1
 
 dictons=json.loads((ROOT/'data/dictons.json').read_text(encoding='utf-8'))
-celebs=json.loads((ROOT/'data/celebrations.json').read_text(encoding='utf-8'))
 proverbes=json.loads((ROOT/'data/proverbes.json').read_text(encoding='utf-8'))
 astronomy=sun_and_moon_data()
 sunrise=astronomy["sunrise"]; sunset=astronomy["sunset"]
@@ -162,7 +161,7 @@ ctx={
  'title':CFG['site_title'],'full_date':full_date.capitalize(),'week':TODAY.isocalendar().week,
  'day_of_year':day_of_year,'remaining':remaining,'saints':format_saint(saints()),'dicton':dictons.get(MD,dictons['default']),
  'sunrise':sunrise,'sunset':sunset,'day_length':day_length,'daylight_difference':daylight_difference,'moon_phase':moon_phase,'moon_illumination_text':moon_illumination_text,'proverbe':proverbe_today,'event':event,'event_url':event_url,
- 'celebrations':celebs.get(MD,['Aucune journée internationale majeure recensée dans la base locale.']),
+ 'celebrations':un_celebrations(),
  'emoji':emoji,'sign':sign,'decan':decan,'city':CFG['ville'],'generated':NOW.strftime('%d/%m/%Y à %H:%M'),
  'site_url':CFG['site_url']
 }
