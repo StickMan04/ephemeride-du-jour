@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import smtplib
 from datetime import date, datetime
 from email.mime.text import MIMEText
@@ -9,6 +10,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import requests
+from bs4 import BeautifulSoup
 from jinja2 import Template
 
 
@@ -104,7 +106,9 @@ def sun_times():
                 value.replace("Z", "+00:00")
             )
 
-            return utc_datetime.astimezone(TZ).strftime("%H h %M")
+            return utc_datetime.astimezone(TZ).strftime(
+                "%H h %M"
+            )
 
         return (
             local_time(data["sunrise"]),
@@ -112,7 +116,11 @@ def sun_times():
         )
 
     except Exception as exc:
-        print(f"Soleil : récupération impossible : {exc}")
+        print(
+            "Soleil : récupération impossible : "
+            f"{exc}"
+        )
+
         return "indisponible", "indisponible"
 
 
@@ -145,9 +153,12 @@ def saint_du_jour():
             return saint
 
     except Exception as exc:
-        print(f"Saint du jour : récupération impossible : {exc}")
+        print(
+            "Saint du jour : récupération impossible : "
+            f"{exc}"
+        )
 
-    # Base locale de secours pour quelques dates importantes.
+    # Base locale de secours en cas d'indisponibilité de Nominis.
     saints_secours = {
         "01-01": "Sainte Marie, Mère de Dieu",
         "01-06": "Saint André Bessette",
@@ -179,8 +190,8 @@ def normaliser_saint(nom_saint):
     Évite d'ajouter deux fois le mot Saint.
 
     Exemple :
-    'Saint Ambroise' reste 'Saint Ambroise'.
-    'Ambroise' devient 'Saint Ambroise'.
+    Saint Ambroise reste Saint Ambroise.
+    Ambroise devient Saint Ambroise.
     """
 
     nom_saint = nom_saint.strip()
@@ -217,18 +228,31 @@ def history_event():
         events = get_json(url).get("events", [])
 
         if events:
-            # La sélection reste identique pendant toute l'année.
-            selected_event = events[TODAY.year % len(events)]
+            selected_event = events[
+                TODAY.year % len(events)
+            ]
 
-            event_year = selected_event.get("year", "")
-            event_text = selected_event.get("text", "").strip()
+            event_year = selected_event.get(
+                "year",
+                "",
+            )
+
+            event_text = selected_event.get(
+                "text",
+                "",
+            ).strip()
 
             if event_text:
                 event_text = event_text.rstrip(".")
 
-                text = f"En {event_year}, {event_text}."
+                text = (
+                    f"En {event_year}, "
+                    f"{event_text}."
+                )
 
-                pages = selected_event.get("pages") or [{}]
+                pages = selected_event.get(
+                    "pages"
+                ) or [{}]
 
                 page_url = (
                     pages[0]
@@ -249,6 +273,149 @@ def history_event():
         "Aucun événement historique n’a pu être récupéré.",
         "",
     )
+
+
+# ============================================================
+# JOURNÉES INTERNATIONALES DES NATIONS UNIES
+# ============================================================
+
+def un_celebrations():
+    """
+    Récupère les célébrations correspondant à la date du jour
+    depuis la liste officielle des Nations Unies.
+
+    Retourne une liste vide lorsqu'aucune célébration officielle
+    n'est recensée ou lorsque la source est indisponible.
+    """
+
+    url = "https://www.un.org/fr/observances/list-days-weeks"
+
+    month_codes = {
+        1: "Jan",
+        2: "Feb",
+        3: "Mar",
+        4: "Apr",
+        5: "May",
+        6: "Jun",
+        7: "Jul",
+        8: "Aug",
+        9: "Sep",
+        10: "Oct",
+        11: "Nov",
+        12: "Dec",
+    }
+
+    expected_date = (
+        f"{TODAY.day:02d} "
+        f"{month_codes[TODAY.month]}"
+    )
+
+    try:
+        response = requests.get(
+            url,
+            headers=HEADERS,
+            timeout=30,
+        )
+
+        response.raise_for_status()
+
+        soup = BeautifulSoup(
+            response.text,
+            "html.parser",
+        )
+
+        celebrations_found = []
+
+        # La page de l'ONU affiche les dates sous la forme
+        # 07 Dec, 24 Jan, etc.
+        date_pattern = re.compile(
+            rf"^\s*{re.escape(expected_date)}\s*$",
+            re.IGNORECASE,
+        )
+
+        date_nodes = soup.find_all(
+            string=date_pattern
+        )
+
+        for date_node in date_nodes:
+            celebration_link = None
+            current_element = date_node.previous_element
+
+            # Recherche du premier lien pertinent avant la date.
+            for _ in range(150):
+                if current_element is None:
+                    break
+
+                if getattr(
+                    current_element,
+                    "name",
+                    None,
+                ) == "a":
+                    label = " ".join(
+                        current_element.get_text(
+                            " ",
+                            strip=True,
+                        ).split()
+                    )
+
+                    href = current_element.get(
+                        "href",
+                        "",
+                    )
+
+                    label_upper = label.upper()
+
+                    is_resolution = (
+                        "A/RES/" in label_upper
+                        or "RES/" in label_upper
+                        or "UNDOCS" in href.upper()
+                        or "DOCS.UN.ORG" in href.upper()
+                    )
+
+                    if (
+                        label
+                        and href
+                        and not is_resolution
+                        and not label.startswith("(")
+                    ):
+                        celebration_link = current_element
+                        break
+
+                current_element = (
+                    current_element.previous_element
+                )
+
+            if celebration_link:
+                celebration_title = " ".join(
+                    celebration_link.get_text(
+                        " ",
+                        strip=True,
+                    ).split()
+                )
+
+                if (
+                    celebration_title
+                    and celebration_title
+                    not in celebrations_found
+                ):
+                    celebrations_found.append(
+                        celebration_title
+                    )
+
+        print(
+            "Célébrations ONU : "
+            f"{len(celebrations_found)} trouvée(s)"
+        )
+
+        return celebrations_found
+
+    except Exception as exc:
+        print(
+            "Célébrations ONU : "
+            f"récupération impossible : {exc}"
+        )
+
+        return []
 
 
 # ============================================================
@@ -298,6 +465,7 @@ def zodiac(day_date: date):
                     day_date.month,
                     day_date.day,
                 )
+
             else:
                 current_date = date(
                     reference_year + 1,
@@ -325,8 +493,13 @@ def zodiac(day_date: date):
             )
 
         if start_date <= current_date <= end_date:
-            days_in_sign = (end_date - start_date).days + 1
-            position = (current_date - start_date).days
+            days_in_sign = (
+                end_date - start_date
+            ).days + 1
+
+            position = (
+                current_date - start_date
+            ).days
 
             decan = min(
                 3,
@@ -339,7 +512,7 @@ def zodiac(day_date: date):
 
 
 def decan_label(decan):
-    """Retourne une formulation française correcte du décan."""
+    """Retourne le libellé français du décan."""
 
     if decan == 1:
         return "1er décan"
@@ -357,12 +530,6 @@ dictons = json.loads(
     )
 )
 
-celebrations = json.loads(
-    (ROOT / "data" / "celebrations.json").read_text(
-        encoding="utf-8"
-    )
-)
-
 
 # ============================================================
 # RÉCUPÉRATION DES INFORMATIONS DU JOUR
@@ -373,16 +540,13 @@ event, event_url = history_event()
 emoji, sign, decan = zodiac(TODAY)
 
 saint_original = saint_du_jour()
-saint_formatted = normaliser_saint(saint_original)
+saint_formatted = normaliser_saint(
+    saint_original
+)
 
-celebrations_today = celebrations.get(MD, [])
-
-# Un résultat est toujours fourni si aucune célébration
-# particulière n'est présente dans la base locale.
-if not celebrations_today:
-    celebrations_today = [
-        f"Nous célébrons la fête de {saint_formatted}."
-    ]
+# La liste reste vide si aucune célébration officielle
+# des Nations Unies n'est recensée.
+celebrations_today = un_celebrations()
 
 day_of_year = TODAY.timetuple().tm_yday
 
@@ -430,7 +594,9 @@ ctx = {
     "decan": decan,
     "decan_text": decan_text,
     "city": CFG["ville"],
-    "generated": NOW.strftime("%d/%m/%Y à %H:%M"),
+    "generated": NOW.strftime(
+        "%d/%m/%Y à %H:%M"
+    ),
 }
 
 
@@ -615,18 +781,24 @@ TEMPLATE = Template(
                 {% endif %}
             </article>
 
-            <article class="card">
-                <h2>🥳 Que célèbre-t-on aujourd’hui ?</h2>
+            {% if celebrations %}
+                <article class="card">
+                    <h2>
+                        🥳 Que célèbre-t-on aujourd’hui ?
+                    </h2>
 
-                <ul>
-                    {% for celebration in celebrations %}
-                        <li>{{ celebration }}</li>
-                    {% endfor %}
-                </ul>
-            </article>
+                    <ul>
+                        {% for celebration in celebrations %}
+                            <li>{{ celebration }}</li>
+                        {% endfor %}
+                    </ul>
+                </article>
+            {% endif %}
 
             <article class="card">
-                <h2>{{ emoji }} Signe astrologique</h2>
+                <h2>
+                    {{ emoji }} Signe astrologique
+                </h2>
 
                 <p>
                     Les personnes nées ce jour sont du signe
@@ -636,8 +808,9 @@ TEMPLATE = Template(
         </section>
 
         <footer>
-            Généré le {{ generated }} ·
-            Sources : Nominis, Sunrise-Sunset et Wikipédia
+            Généré le {{ generated }} · Sources :
+            Nominis, Nations Unies, Sunrise-Sunset
+            et Wikipédia
         </footer>
     </main>
 </body>
@@ -673,7 +846,18 @@ archives.mkdir(
 # MESSAGE TELEGRAM, WHATSAPP ET E-MAIL
 # ============================================================
 
-celebration_text = " ; ".join(celebrations_today)
+celebration_section = ""
+
+if celebrations_today:
+    celebration_text = " ; ".join(
+        celebrations_today
+    )
+
+    celebration_section = (
+        "\n"
+        "🥳 Que célèbre-t-on aujourd’hui ? "
+        f"{celebration_text}\n"
+    )
 
 summary = (
     "🌞 L’ÉPHÉMÉRIDE DU JOUR\n"
@@ -696,9 +880,7 @@ summary = (
     f"Coucher : {sunset}\n"
     "\n"
     f"📜 Événement historique : {event}\n"
-    "\n"
-    f"🥳 Que célèbre-t-on aujourd’hui ? "
-    f"{celebration_text}\n"
+    f"{celebration_section}"
     "\n"
     f"{emoji} Les personnes nées ce jour sont "
     f"du signe du {sign}, {decan_text}."
@@ -832,10 +1014,12 @@ if smtp_host and smtp_user and smtp_password and email_to:
             timeout=30,
         ) as smtp:
             smtp.starttls()
+
             smtp.login(
                 smtp_user,
                 smtp_password,
             )
+
             smtp.send_message(message)
 
         print("Email: sent")
