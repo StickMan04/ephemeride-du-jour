@@ -507,18 +507,58 @@ if telegram_token and telegram_chat_id:
 else:
     print("Telegram: secrets not configured")
 
-# Optional WhatsApp channel.
+# WhatsApp CallMeBot : mise en gras et messages courts.
+def convertir_html_whatsapp(message):
+    import html
+    import re
+    message = re.sub(r"<\s*(?:b|strong)\s*>(.*?)<\s*/\s*(?:b|strong)\s*>",
+                     lambda m: "*" + html.unescape(m.group(1)) + "*", message, flags=re.I | re.S)
+    message = re.sub(r"<[^>]+>", "", message)
+    return html.unescape(message)
+
+
+def decouper_whatsapp(message, taille=650):
+    sections = [part.strip() for part in message.split("\n\n") if part.strip()]
+    blocs, courant = [], ""
+    for section in sections:
+        morceaux = [section[i:i + taille] for i in range(0, len(section), taille)]
+        for morceau in morceaux:
+            tentative = courant + ("\n\n" if courant else "") + morceau
+            if courant and len(tentative) > taille:
+                blocs.append(courant)
+                courant = morceau
+            else:
+                courant = tentative
+    if courant:
+        blocs.append(courant)
+    return blocs
+
+
+def envoyer_whatsapp_complet(message, phone, api_key):
+    import time
+    morceaux = decouper_whatsapp(convertir_html_whatsapp(message))
+    for index, morceau in enumerate(morceaux, 1):
+        texte = f"ÉPHÉMÉRIDE ({index}/{len(morceaux)})\n\n{morceau}" if len(morceaux) > 1 else morceau
+        reponse = requests.get(
+            "https://api.callmebot.com/whatsapp.php",
+            params={"phone": phone, "text": texte, "apikey": api_key}, timeout=35,
+        )
+        reponse.raise_for_status()
+        print(f"WhatsApp: partie {index}/{len(morceaux)} acceptée")
+        if index < len(morceaux):
+            time.sleep(5)
+
+
 phone = os.getenv("CALLMEBOT_PHONE", "").strip()
 callmebot_key = os.getenv("CALLMEBOT_APIKEY", "").strip()
 if phone and callmebot_key:
     try:
-        response = requests.get("https://api.callmebot.com/whatsapp.php", params={"phone": phone, "text": plain_summary, "apikey": callmebot_key}, timeout=30)
-        response.raise_for_status()
-        print("WhatsApp: sent")
+        envoyer_whatsapp_complet(summary, phone, callmebot_key)
     except Exception as exc:
-        print(f"WhatsApp: failed: {exc}")
+        print(f"WhatsApp: failed: {type(exc).__name__}: {exc}")
 else:
     print("WhatsApp: secrets not configured")
+
 
 # Optional backup email. Supports comma-separated recipients.
 smtp_host = os.getenv("SMTP_HOST", "").strip()
