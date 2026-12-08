@@ -1,0 +1,2564 @@
+{
+  "01-01": {
+    "categorie": "Astronomie",
+    "texte": "Le Système solaire possède une seule étoile : le Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-02": {
+    "categorie": "Géographie",
+    "texte": "La Terre est une planète rocheuse.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-03": {
+    "categorie": "Astronomie",
+    "texte": "Huit planètes gravitent autour du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-04": {
+    "categorie": "Géographie",
+    "texte": "La surface de la Terre comporte des montagnes, des plaines et des vallées.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-05": {
+    "categorie": "Astronomie",
+    "texte": "Cinq planètes naines sont officiellement reconnues dans le Système solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-06": {
+    "categorie": "Géographie",
+    "texte": "L’eau couvre environ 70 % de la surface terrestre.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-07": {
+    "categorie": "Astronomie",
+    "texte": "Le Système solaire comprend des centaines de lunes.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-08": {
+    "categorie": "Géographie",
+    "texte": "La Terre est parfois surnommée la planète océan.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-09": {
+    "categorie": "Astronomie",
+    "texte": "Le Système solaire comprend des milliers de comètes.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-10": {
+    "categorie": "Géographie",
+    "texte": "Le glacier Lambert-Fisher se trouve en Antarctique.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-11": {
+    "categorie": "Astronomie",
+    "texte": "Le Système solaire contient aussi de très nombreux astéroïdes.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-12": {
+    "categorie": "Géographie",
+    "texte": "Le glacier Lambert-Fisher mesure plusieurs centaines de kilomètres de long.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-13": {
+    "categorie": "Astronomie",
+    "texte": "Notre Système solaire se trouve dans la Voie lactée.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-14": {
+    "categorie": "Géographie",
+    "texte": "Les satellites permettent d’observer les océans et les continents.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-15": {
+    "categorie": "Astronomie",
+    "texte": "La Voie lactée est une galaxie spirale barrée.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-16": {
+    "categorie": "Géographie",
+    "texte": "Les scientifiques suivent l’évolution des glaces grâce aux observations spatiales.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-17": {
+    "categorie": "Astronomie",
+    "texte": "Le Soleil se trouve dans une région appelée bras d’Orion.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-18": {
+    "categorie": "Géographie",
+    "texte": "L’océan mondial couvre environ 71 % de la surface terrestre.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-19": {
+    "categorie": "Astronomie",
+    "texte": "Le Système solaire met environ 230 millions d’années à tourner autour du centre galactique.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-20": {
+    "categorie": "Géographie",
+    "texte": "L’océan mondial est réparti géographiquement en plusieurs bassins.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-21": {
+    "categorie": "Astronomie",
+    "texte": "La ceinture de Kuiper s’étend au-delà de l’orbite de Neptune.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-22": {
+    "categorie": "Géographie",
+    "texte": "L’océan Pacifique est l’un des cinq grands bassins océaniques nommés.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-23": {
+    "categorie": "Astronomie",
+    "texte": "Pluton est l’un des objets les plus connus de la ceinture de Kuiper.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-24": {
+    "categorie": "Géographie",
+    "texte": "L’océan Atlantique fait partie des grands bassins océaniques.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-25": {
+    "categorie": "Astronomie",
+    "texte": "Le nuage d’Oort est une structure supposée entourer très loin le Système solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-26": {
+    "categorie": "Animaux",
+    "texte": "La baleine bleue est le plus grand animal vivant connu.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-27": {
+    "categorie": "Astronomie",
+    "texte": "Le nuage d’Oort n’a pas encore été observé directement.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-28": {
+    "categorie": "Géographie",
+    "texte": "L’océan Indien constitue un grand bassin océanique.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-29": {
+    "categorie": "Astronomie",
+    "texte": "Une unité astronomique correspond approximativement à la distance Terre-Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-30": {
+    "categorie": "Animaux",
+    "texte": "Le plancton comprend des organismes minuscules vivant dans l’eau.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "01-31": {
+    "categorie": "Astronomie",
+    "texte": "Une unité astronomique représente environ 150 millions de kilomètres.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-01": {
+    "categorie": "Corps humain",
+    "texte": "Le cœur humain possède quatre cavités.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-02": {
+    "categorie": "Astronomie",
+    "texte": "L’héliosphère est une bulle façonnée par le vent solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-03": {
+    "categorie": "Géographie",
+    "texte": "L’océan Arctique est un des cinq bassins océaniques nommés.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-04": {
+    "categorie": "Astronomie",
+    "texte": "Le vent solaire transporte des particules chargées électriquement.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-05": {
+    "categorie": "Animaux",
+    "texte": "Les réseaux alimentaires marins relient les organismes par leurs relations de prédation.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-06": {
+    "categorie": "Astronomie",
+    "texte": "Voyager 1 a atteint l’espace interstellaire en 2012.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-07": {
+    "categorie": "Corps humain",
+    "texte": "Les deux cavités supérieures du cœur sont les oreillettes.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-08": {
+    "categorie": "Astronomie",
+    "texte": "Voyager 2 a rejoint l’espace interstellaire en 2018.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-09": {
+    "categorie": "Géographie",
+    "texte": "L’océan Austral entoure l’Antarctique.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-10": {
+    "categorie": "Astronomie",
+    "texte": "Les sondes Voyager ont été lancées en 1977.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-11": {
+    "categorie": "Animaux",
+    "texte": "De petits organismes marins servent de nourriture à des animaux plus grands.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-12": {
+    "categorie": "Astronomie",
+    "texte": "Les comètes du nuage d’Oort pourraient venir de régions extrêmement éloignées du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-13": {
+    "categorie": "Corps humain",
+    "texte": "Les deux cavités inférieures du cœur sont les ventricules.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-14": {
+    "categorie": "Astronomie",
+    "texte": "La limite de l’héliosphère est plus proche du Soleil que les régions externes supposées du nuage d’Oort.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-15": {
+    "categorie": "Géographie",
+    "texte": "Les courants marins déplacent de l’eau en surface et en profondeur.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-16": {
+    "categorie": "Astronomie",
+    "texte": "Le Soleil parcourt la galaxie avec le reste du Système solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-17": {
+    "categorie": "Animaux",
+    "texte": "Les récifs coralliens abritent de nombreuses espèces.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-18": {
+    "categorie": "Astronomie",
+    "texte": "La gravitation maintient les planètes sur leurs orbites autour du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-19": {
+    "categorie": "Corps humain",
+    "texte": "Une cloison sépare les parties droite et gauche du cœur.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-20": {
+    "categorie": "Astronomie",
+    "texte": "Mercure est la planète la plus proche du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-21": {
+    "categorie": "Géographie",
+    "texte": "Les courants marins influencent le climat de nombreuses régions.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-22": {
+    "categorie": "Astronomie",
+    "texte": "Mercure est la plus petite planète du Système solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-23": {
+    "categorie": "Animaux",
+    "texte": "Les polypes coralliens sont des animaux.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-24": {
+    "categorie": "Astronomie",
+    "texte": "Vénus est la deuxième planète à partir du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-25": {
+    "categorie": "Corps humain",
+    "texte": "Le muscle cardiaque est appelé myocarde.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-26": {
+    "categorie": "Astronomie",
+    "texte": "La Terre est la troisième planète à partir du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-27": {
+    "categorie": "Géographie",
+    "texte": "Les océans contribuent aux échanges de chaleur de la planète.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-28": {
+    "categorie": "Astronomie",
+    "texte": "Mars est la quatrième planète à partir du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "02-29": {
+    "categorie": "Animaux",
+    "texte": "Les coraux peuvent former de grandes colonies.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-01": {
+    "categorie": "Astronomie",
+    "texte": "Jupiter est la cinquième planète à partir du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-02": {
+    "categorie": "Corps humain",
+    "texte": "L’endocarde tapisse l’intérieur des cavités du cœur.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-03": {
+    "categorie": "Astronomie",
+    "texte": "Saturne est la sixième planète à partir du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-04": {
+    "categorie": "Géographie",
+    "texte": "Les déchets marins peuvent être transportés sur de longues distances.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-05": {
+    "categorie": "Astronomie",
+    "texte": "Uranus est la septième planète à partir du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-06": {
+    "categorie": "Animaux",
+    "texte": "Certaines espèces de coraux vivent en eaux profondes et froides.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-07": {
+    "categorie": "Astronomie",
+    "texte": "Neptune est la huitième planète à partir du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-08": {
+    "categorie": "Corps humain",
+    "texte": "Le péricarde entoure et protège le cœur.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-09": {
+    "categorie": "Astronomie",
+    "texte": "Neptune est la planète la plus éloignée du Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-10": {
+    "categorie": "Géographie",
+    "texte": "Une partie des déchets marins finit sur les plages.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-11": {
+    "categorie": "Astronomie",
+    "texte": "Jupiter est la plus grande planète du Système solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-12": {
+    "categorie": "Animaux",
+    "texte": "Les estuaires sont des zones de rencontre entre eaux fluviales et marines.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-13": {
+    "categorie": "Astronomie",
+    "texte": "Saturne est la deuxième plus grande planète du Système solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-14": {
+    "categorie": "Corps humain",
+    "texte": "Une petite quantité de liquide limite les frottements autour du cœur.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-15": {
+    "categorie": "Astronomie",
+    "texte": "Uranus est la troisième plus grande planète du Système solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-16": {
+    "categorie": "Géographie",
+    "texte": "Certains déchets marins coulent vers le fond.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-17": {
+    "categorie": "Astronomie",
+    "texte": "Neptune est la quatrième plus grande planète du Système solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-18": {
+    "categorie": "Animaux",
+    "texte": "La salinité peut varier fortement dans un estuaire.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-19": {
+    "categorie": "Astronomie",
+    "texte": "Les quatre planètes internes possèdent des surfaces solides.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-20": {
+    "categorie": "Corps humain",
+    "texte": "Le cœur se trouve dans la poitrine, près des poumons.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-21": {
+    "categorie": "Astronomie",
+    "texte": "Mercure, Vénus, Terre et Mars sont des planètes telluriques.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-22": {
+    "categorie": "Géographie",
+    "texte": "L’acidification de l’océan est liée à l’augmentation du dioxyde de carbone.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-23": {
+    "categorie": "Astronomie",
+    "texte": "Jupiter et Saturne sont des géantes gazeuses.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-24": {
+    "categorie": "Animaux",
+    "texte": "Les estuaires offrent des habitats à de nombreuses espèces.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-25": {
+    "categorie": "Astronomie",
+    "texte": "Uranus et Neptune sont des géantes de glace.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-26": {
+    "categorie": "Corps humain",
+    "texte": "Les ventricules propulsent le sang hors du cœur.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-27": {
+    "categorie": "Astronomie",
+    "texte": "Pluton a été reclassée parmi les planètes naines en 2006.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-28": {
+    "categorie": "Géographie",
+    "texte": "L’échelle du pH est logarithmique.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-29": {
+    "categorie": "Astronomie",
+    "texte": "Cérès est une planète naine située dans la ceinture principale d’astéroïdes.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-30": {
+    "categorie": "Animaux",
+    "texte": "La pollution peut menacer les organismes marins.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "03-31": {
+    "categorie": "Astronomie",
+    "texte": "Éris fait partie des cinq planètes naines officiellement reconnues.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-01": {
+    "categorie": "Corps humain",
+    "texte": "Les oreillettes reçoivent le sang provenant du corps ou des poumons.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-02": {
+    "categorie": "Astronomie",
+    "texte": "Hauméa est une planète naine officiellement reconnue.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-03": {
+    "categorie": "Géographie",
+    "texte": "Une baisse de 0,1 unité de pH représente une augmentation sensible de l’acidité.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-04": {
+    "categorie": "Animaux",
+    "texte": "Le réchauffement des océans peut perturber les écosystèmes marins.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-05": {
+    "categorie": "Astronomie",
+    "texte": "Makémaké est une planète naine officiellement reconnue.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-06": {
+    "categorie": "Corps humain",
+    "texte": "Le ventricule gauche contribue à envoyer le sang vers l’ensemble du corps.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-07": {
+    "categorie": "Géographie",
+    "texte": "Les océans fournissent des ressources alimentaires à des milliards de personnes.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-08": {
+    "categorie": "Technologies",
+    "texte": "La vis d’Archimède est une machine ancienne permettant notamment de déplacer de l’eau.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-09": {
+    "categorie": "Animaux",
+    "texte": "La surpêche peut déséquilibrer les réseaux alimentaires marins.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-10": {
+    "categorie": "Astronomie",
+    "texte": "Le mot « planète » dérive d’un terme grec signifiant « errant ».",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-11": {
+    "categorie": "Corps humain",
+    "texte": "Le cœur possède quatre valves principales.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-12": {
+    "categorie": "Géographie",
+    "texte": "Les zones côtières accueillent une part importante de la population humaine.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-13": {
+    "categorie": "Technologies",
+    "texte": "La clepsydre mesure le temps à l’aide de l’écoulement de l’eau.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-14": {
+    "categorie": "Animaux",
+    "texte": "Les mammifères marins font partie des groupes étudiés par les océanographes.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-15": {
+    "categorie": "Astronomie",
+    "texte": "Certaines exoplanètes gravitent autour d’étoiles autres que le Soleil.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-16": {
+    "categorie": "Corps humain",
+    "texte": "La valve tricuspide sépare l’oreillette droite du ventricule droit.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-17": {
+    "categorie": "Géographie",
+    "texte": "Les grands lacs participent aussi aux systèmes climatiques régionaux.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-18": {
+    "categorie": "Sciences",
+    "texte": "L’atmosphère terrestre comporte cinq grandes couches.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-19": {
+    "categorie": "Technologies",
+    "texte": "Héron d’Alexandrie a décrit une machine fonctionnant grâce à la vapeur.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-20": {
+    "categorie": "Animaux",
+    "texte": "Les récifs coralliens sont parfois surnommés les forêts tropicales des mers.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-21": {
+    "categorie": "Astronomie",
+    "texte": "Des planètes errantes ne sont pas liées à une étoile.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/planets/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-22": {
+    "categorie": "Corps humain",
+    "texte": "La valve mitrale sépare l’oreillette gauche du ventricule gauche.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-23": {
+    "categorie": "Géographie",
+    "texte": "Les marées et les courants sont suivis par des instruments océanographiques.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-24": {
+    "categorie": "Sciences",
+    "texte": "La troposphère est la couche atmosphérique la plus proche du sol.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-25": {
+    "categorie": "Technologies",
+    "texte": "Le papier est associé à des innovations développées dans la Chine ancienne.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-26": {
+    "categorie": "Animaux",
+    "texte": "Environ un quart des poissons marins dépendent de récifs coralliens en bonne santé.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-27": {
+    "categorie": "Astronomie",
+    "texte": "Des missions spatiales ont visité chacune des huit planètes du Système solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-28": {
+    "categorie": "Corps humain",
+    "texte": "La valve pulmonaire sépare le ventricule droit de l’artère pulmonaire.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-29": {
+    "categorie": "Géographie",
+    "texte": "Le plus puissant séisme mesuré instrumentalement a atteint une magnitude de 9,5 au Chili en 1960.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "04-30": {
+    "categorie": "Sciences",
+    "texte": "La stratosphère se trouve au-dessus de la troposphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-01": {
+    "categorie": "Technologies",
+    "texte": "Gutenberg a contribué à la diffusion de l’imprimerie à caractères mobiles en Europe.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-02": {
+    "categorie": "Animaux",
+    "texte": "Les récifs offrent des abris à de nombreuses espèces de poissons.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-03": {
+    "categorie": "Astronomie",
+    "texte": "Des sondes spatiales ont étudié des astéroïdes et des comètes de près.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-04": {
+    "categorie": "Corps humain",
+    "texte": "La valve aortique sépare le ventricule gauche de l’aorte.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-05": {
+    "categorie": "Géographie",
+    "texte": "Le séisme d’Alaska de 1964 a atteint une magnitude de 9,2.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-06": {
+    "categorie": "Sciences",
+    "texte": "La mésosphère se situe au-dessus de la stratosphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-07": {
+    "categorie": "Technologies",
+    "texte": "La machine à tricoter de William Lee date de la fin du XVIe siècle.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-08": {
+    "categorie": "Animaux",
+    "texte": "Les récifs fournissent des lieux de reproduction à de nombreux organismes.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-09": {
+    "categorie": "Astronomie",
+    "texte": "La mission OSIRIS-REx a prélevé un échantillon sur l’astéroïde Bennu.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-10": {
+    "categorie": "Corps humain",
+    "texte": "Les valves cardiaques empêchent le sang de refluer en arrière.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-11": {
+    "categorie": "Géographie",
+    "texte": "Les ondes P sont les premières ondes sismiques à arriver à une station.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-12": {
+    "categorie": "Sciences",
+    "texte": "La thermosphère s’étend au-dessus de la mésosphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-13": {
+    "categorie": "Technologies",
+    "texte": "Le baromètre à mercure a été mis au point au XVIIe siècle.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-14": {
+    "categorie": "Animaux",
+    "texte": "Les récifs coralliens peuvent être présents dans des eaux tropicales peu profondes.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-15": {
+    "categorie": "Astronomie",
+    "texte": "Les scientifiques étudient la géologie des planètes pour comprendre leur évolution.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-16": {
+    "categorie": "Corps humain",
+    "texte": "Les veines transportent le sang vers le cœur.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-17": {
+    "categorie": "Géographie",
+    "texte": "Les ondes P compriment et dilatent les matériaux qu’elles traversent.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-18": {
+    "categorie": "Sciences",
+    "texte": "L’exosphère constitue la région externe de l’atmosphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-19": {
+    "categorie": "Technologies",
+    "texte": "Les pompes à air ont été développées au XVIIe siècle.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-20": {
+    "categorie": "Animaux",
+    "texte": "Il existe aussi des communautés coralliennes en eaux profondes.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-21": {
+    "categorie": "Astronomie",
+    "texte": "Les chercheurs cherchent des indices d’habitabilité sur d’autres mondes.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-22": {
+    "categorie": "Corps humain",
+    "texte": "Les artères transportent le sang depuis le cœur.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-23": {
+    "categorie": "Géographie",
+    "texte": "La faille de San Andreas se déplace de plusieurs centimètres par an.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-24": {
+    "categorie": "Sciences",
+    "texte": "La troposphère atteint en moyenne une douzaine de kilomètres d’altitude.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-25": {
+    "categorie": "Technologies",
+    "texte": "L’horloge à pendule a été mise au point au XVIIe siècle.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-26": {
+    "categorie": "Animaux",
+    "texte": "Les coraux constructeurs de récifs créent des habitats complexes.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-27": {
+    "categorie": "Astronomie",
+    "texte": "Les planètes rocheuses se sont formées à partir de poussières et de petits corps.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-28": {
+    "categorie": "Corps humain",
+    "texte": "Les veines caves ramènent vers le cœur du sang pauvre en oxygène.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-29": {
+    "categorie": "Géographie",
+    "texte": "La faille de San Andreas marque une frontière entre deux plaques tectoniques.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-30": {
+    "categorie": "Sciences",
+    "texte": "La troposphère contient la majeure partie de la vapeur d’eau atmosphérique.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "05-31": {
+    "categorie": "Technologies",
+    "texte": "La cocotte-minute est issue d’inventions de Denis Papin.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-01": {
+    "categorie": "Animaux",
+    "texte": "Les polypes coralliens participent à la construction des récifs.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-02": {
+    "categorie": "Astronomie",
+    "texte": "Jupiter et Saturne sont constituées principalement d’hydrogène et d’hélium.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-03": {
+    "categorie": "Corps humain",
+    "texte": "L’artère pulmonaire conduit vers les poumons du sang pauvre en oxygène.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-04": {
+    "categorie": "Géographie",
+    "texte": "Le rift est-africain est une zone où la croûte continentale s’étire.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-05": {
+    "categorie": "Sciences",
+    "texte": "La plupart des phénomènes météorologiques se produisent dans la troposphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-06": {
+    "categorie": "Technologies",
+    "texte": "La machine à vapeur de Newcomen date du début du XVIIIe siècle.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-07": {
+    "categorie": "Animaux",
+    "texte": "Les récifs coralliens peuvent être fragilisés par le blanchissement.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-08": {
+    "categorie": "Astronomie",
+    "texte": "Uranus et Neptune contiennent des composés comme l’eau, le méthane et l’ammoniac.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-09": {
+    "categorie": "Corps humain",
+    "texte": "Les veines pulmonaires ramènent au cœur du sang enrichi en oxygène.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-10": {
+    "categorie": "Géographie",
+    "texte": "Des séismes se produisent aussi sur la Lune.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-11": {
+    "categorie": "Sciences",
+    "texte": "La température diminue généralement avec l’altitude dans la troposphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-12": {
+    "categorie": "Technologies",
+    "texte": "James Watt a amélioré la machine à vapeur au XVIIIe siècle.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-13": {
+    "categorie": "Animaux",
+    "texte": "Les scientifiques utilisent des satellites pour surveiller les récifs.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-14": {
+    "categorie": "Astronomie",
+    "texte": "Europa est une lune glacée de Jupiter étudiée pour son potentiel d’habitabilité.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-15": {
+    "categorie": "Corps humain",
+    "texte": "L’aorte est la grande artère qui distribue le sang au reste du corps.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-16": {
+    "categorie": "Géographie",
+    "texte": "Les séismes lunaires sont généralement moins puissants que les séismes terrestres.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-17": {
+    "categorie": "Sciences",
+    "texte": "La couche d’ozone se trouve principalement dans la stratosphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-18": {
+    "categorie": "Technologies",
+    "texte": "Le tube de Pitot sert à mesurer la vitesse d’un écoulement.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-19": {
+    "categorie": "Animaux",
+    "texte": "Les scientifiques étudient des carottes de corail pour reconstituer des environnements passés.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-20": {
+    "categorie": "Astronomie",
+    "texte": "La mission Europa Clipper doit étudier l’environnement d’Europa.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-21": {
+    "categorie": "Corps humain",
+    "texte": "Les artères coronaires alimentent le muscle cardiaque en oxygène.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-22": {
+    "categorie": "Géographie",
+    "texte": "Les premières méthodes d’enregistrement des séismes utilisaient des dispositifs mécaniques.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-23": {
+    "categorie": "Sciences",
+    "texte": "L’ozone stratosphérique contribue à protéger la vie des ultraviolets solaires.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-24": {
+    "categorie": "Technologies",
+    "texte": "La navette volante a transformé le tissage au XVIIIe siècle.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-25": {
+    "categorie": "Animaux",
+    "texte": "La restauration des récifs coralliens fait l’objet de programmes de recherche.",
+    "source": "NOAA",
+    "url": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-26": {
+    "categorie": "Astronomie",
+    "texte": "Les météores sont liés à l’entrée de petits corps dans une atmosphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-27": {
+    "categorie": "Corps humain",
+    "texte": "Le sang passe par les poumons pour s’enrichir en oxygène.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-28": {
+    "categorie": "Géographie",
+    "texte": "Certains anciens sismomètres utilisaient de grands pendules.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-29": {
+    "categorie": "Sciences",
+    "texte": "La température augmente avec l’altitude dans une partie de la stratosphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "06-30": {
+    "categorie": "Technologies",
+    "texte": "Le chronomètre de marine a amélioré la détermination de la longitude en mer.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-01": {
+    "categorie": "Animaux",
+    "texte": "Les insectes possèdent six pattes.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-02": {
+    "categorie": "Astronomie",
+    "texte": "Les comètes font partie des petits corps étudiés par la science planétaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/planetary-science/focus-areas/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-03": {
+    "categorie": "Corps humain",
+    "texte": "Le ventricule gauche produit la pression nécessaire à la circulation générale.",
+    "source": "NIH",
+    "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-04": {
+    "categorie": "Géographie",
+    "texte": "Les séismes sont liés à la libération brutale d’énergie dans les roches.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-05": {
+    "categorie": "Sciences",
+    "texte": "La mésosphère est la couche où brûlent de nombreux météores.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-06": {
+    "categorie": "Technologies",
+    "texte": "Les métiers mécaniques ont transformé la production textile.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-07": {
+    "categorie": "Animaux",
+    "texte": "Le corps d’un insecte comprend une tête, un thorax et un abdomen.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-08": {
+    "categorie": "Astronomie",
+    "texte": "Les lunes sont aussi appelées satellites naturels.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-09": {
+    "categorie": "Corps humain",
+    "texte": "Le squelette adulte compte généralement 206 os.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/imagepages/9065.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-10": {
+    "categorie": "Géographie",
+    "texte": "Un séisme peut résulter du glissement soudain de deux blocs le long d’une faille.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-11": {
+    "categorie": "Sciences",
+    "texte": "Le sommet de la mésosphère figure parmi les régions les plus froides de l’atmosphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-12": {
+    "categorie": "Technologies",
+    "texte": "Les premières machines sous-marines remontent à plusieurs siècles.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-13": {
+    "categorie": "Animaux",
+    "texte": "Les insectes possèdent une paire d’antennes.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-14": {
+    "categorie": "Astronomie",
+    "texte": "Certaines lunes gravitent autour de planètes naines.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-15": {
+    "categorie": "Corps humain",
+    "texte": "Le squelette soutient les tissus mous du corps.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/imagepages/9065.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-16": {
+    "categorie": "Géographie",
+    "texte": "Les mouvements des plaques tectoniques créent des contraintes dans les roches.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-17": {
+    "categorie": "Sciences",
+    "texte": "Les nuages noctiluques peuvent apparaître près du sommet de la mésosphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-18": {
+    "categorie": "Technologies",
+    "texte": "Les premiers appareils photographiques nécessitaient de longs temps de pose.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-19": {
+    "categorie": "Animaux",
+    "texte": "Les insectes appartiennent au groupe des arthropodes.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-20": {
+    "categorie": "Astronomie",
+    "texte": "Certains astéroïdes possèdent eux aussi de petites lunes.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-21": {
+    "categorie": "Corps humain",
+    "texte": "Les os servent de points d’attache à de nombreux muscles.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/imagepages/9065.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-22": {
+    "categorie": "Géographie",
+    "texte": "Les contraintes accumulées peuvent être libérées lors d’un tremblement de terre.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-23": {
+    "categorie": "Sciences",
+    "texte": "L’ionosphère comprend des régions de la thermosphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-24": {
+    "categorie": "Technologies",
+    "texte": "La fabrication de l’acier a été transformée par le procédé Bessemer.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-25": {
+    "categorie": "Animaux",
+    "texte": "Les arthropodes possèdent un exosquelette.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-26": {
+    "categorie": "Astronomie",
+    "texte": "La plupart des lunes sont des corps solides.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-27": {
+    "categorie": "Corps humain",
+    "texte": "Les os peuvent agir comme des leviers lors des mouvements.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/imagepages/9065.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-28": {
+    "categorie": "Géographie",
+    "texte": "Les séismes ne se produisent pas uniquement sur les côtes océaniques.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-29": {
+    "categorie": "Sciences",
+    "texte": "La thermosphère est très peu dense malgré ses températures élevées.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-30": {
+    "categorie": "Technologies",
+    "texte": "Les inventions techniques ont souvent été améliorées par plusieurs générations de chercheurs.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "07-31": {
+    "categorie": "Animaux",
+    "texte": "Les araignées ont huit pattes et ne sont pas des insectes.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-01": {
+    "categorie": "Astronomie",
+    "texte": "Certaines lunes possèdent une atmosphère.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-02": {
+    "categorie": "Corps humain",
+    "texte": "Les os constituent une réserve de calcium.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/imagepages/9065.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-03": {
+    "categorie": "Géographie",
+    "texte": "Une faille inconnue peut provoquer un séisme important.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-04": {
+    "categorie": "Histoire",
+    "texte": "Des outils de pierre ont été fabriqués il y a plus de trois millions d’années.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-05": {
+    "categorie": "Sciences",
+    "texte": "La troposphère est plus épaisse près de l’équateur que près des pôles.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-06": {
+    "categorie": "Technologies",
+    "texte": "Ctesibios d’Alexandrie a conçu des horloges à eau dans l’Antiquité.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-07": {
+    "categorie": "Animaux",
+    "texte": "Les ailes des insectes sont attachées au thorax.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-08": {
+    "categorie": "Astronomie",
+    "texte": "Les lunes ont des tailles et des formes très variées.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-09": {
+    "categorie": "Corps humain",
+    "texte": "Les os constituent aussi une réserve de phosphate.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/imagepages/9065.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-10": {
+    "categorie": "Géographie",
+    "texte": "Les plaques tectoniques se déplacent continuellement, mais très lentement.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-11": {
+    "categorie": "Histoire",
+    "texte": "Les premières technologies humaines sont antérieures à notre espèce actuelle.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-12": {
+    "categorie": "Sciences",
+    "texte": "Les couches atmosphériques sont définies notamment par l’évolution de la température.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-13": {
+    "categorie": "Technologies",
+    "texte": "Cornelis Drebbel a développé un sous-marin mû par des rames au XVIIe siècle.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-14": {
+    "categorie": "Animaux",
+    "texte": "Les pattes des insectes sont attachées au thorax.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-15": {
+    "categorie": "Astronomie",
+    "texte": "Les lunes découvertes récemment reçoivent d’abord une désignation provisoire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-16": {
+    "categorie": "Corps humain",
+    "texte": "La moelle osseuse participe à la production des cellules sanguines.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/imagepages/9065.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-17": {
+    "categorie": "Géographie",
+    "texte": "La taille d’un séisme dépend notamment de la surface de rupture de la faille.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-18": {
+    "categorie": "Histoire",
+    "texte": "La maîtrise du feu remonte à une période très ancienne de la préhistoire.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-19": {
+    "categorie": "Sciences",
+    "texte": "La météo décrit les conditions atmosphériques à court terme.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/a-guide-to-climate-change/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-20": {
+    "categorie": "Technologies",
+    "texte": "Evangelista Torricelli est associé à l’invention du baromètre à mercure.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-21": {
+    "categorie": "Animaux",
+    "texte": "Certaines espèces d’insectes n’ont pas d’ailes.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-22": {
+    "categorie": "Astronomie",
+    "texte": "Des noms de personnages mythologiques sont attribués à de nombreuses lunes.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-23": {
+    "categorie": "Corps humain",
+    "texte": "La cage thoracique contribue au soutien de la paroi thoracique.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/imagepages/9065.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-24": {
+    "categorie": "Géographie",
+    "texte": "Le « cercle de feu » du Pacifique concentre de nombreux volcans et séismes.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-25": {
+    "categorie": "Histoire",
+    "texte": "L’agriculture s’est développée au cours de la révolution néolithique.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-26": {
+    "categorie": "Sciences",
+    "texte": "Le climat se caractérise par des observations sur de longues périodes.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/a-guide-to-climate-change/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-27": {
+    "categorie": "Technologies",
+    "texte": "Otto von Guericke a contribué au développement de la pompe à air.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-28": {
+    "categorie": "Animaux",
+    "texte": "Les mouches possèdent des balanciers qui contribuent à leur stabilité en vol.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-29": {
+    "categorie": "Astronomie",
+    "texte": "Des lunes d’Uranus portent des noms de personnages de Shakespeare.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-30": {
+    "categorie": "Corps humain",
+    "texte": "Les os sont des tissus vivants qui se renouvellent au cours de la vie.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/bonediseases.html",
+    "statut": "source_documentaire_a_relire"
+  },
+  "08-31": {
+    "categorie": "Géographie",
+    "texte": "Des séismes peuvent se produire dans des régions continentales éloignées des frontières de plaques.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-01": {
+    "categorie": "Histoire",
+    "texte": "La poterie a été développée dans plusieurs sociétés anciennes.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-02": {
+    "categorie": "Sciences",
+    "texte": "Les normales climatiques sont souvent établies sur environ trente ans.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/a-guide-to-climate-change/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-03": {
+    "categorie": "Technologies",
+    "texte": "Christiaan Huygens est associé à l’horloge à pendule.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-04": {
+    "categorie": "Animaux",
+    "texte": "Les élytres des coléoptères protègent les ailes situées dessous.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-05": {
+    "categorie": "Astronomie",
+    "texte": "Certaines lunes d’Uranus portent aussi des noms inspirés de la poésie d’Alexander Pope.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-06": {
+    "categorie": "Corps humain",
+    "texte": "Durant l’enfance, l’organisme construit rapidement de la matière osseuse.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/bonediseases.html",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-07": {
+    "categorie": "Géographie",
+    "texte": "Les ondes sismiques propagent l’énergie libérée par un tremblement de terre.",
+    "source": "USGS",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-08": {
+    "categorie": "Histoire",
+    "texte": "Le tissage est une technologie très ancienne.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-09": {
+    "categorie": "Sciences",
+    "texte": "L’effet de serre naturel contribue à réchauffer la surface terrestre.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/a-guide-to-climate-change/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-10": {
+    "categorie": "Technologies",
+    "texte": "Antonie van Leeuwenhoek a développé des microscopes à lentille unique.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-11": {
+    "categorie": "Animaux",
+    "texte": "Les insectes forment l’un des groupes d’animaux les plus diversifiés.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-12": {
+    "categorie": "Astronomie",
+    "texte": "La Lune terrestre se serait formée après un gigantesque impact.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-13": {
+    "categorie": "Corps humain",
+    "texte": "La densité osseuse peut diminuer avec l’âge.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/bonediseases.html",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-14": {
+    "categorie": "Culture",
+    "texte": "Le saxophone a été breveté par Adolphe Sax en 1846.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/list/10-inventions-that-changed-your-world",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-15": {
+    "categorie": "Géographie",
+    "texte": "La tectonique des plaques explique une grande partie de l’activité sismique mondiale.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-16": {
+    "categorie": "Histoire",
+    "texte": "Les systèmes d’irrigation existaient dans les grandes civilisations fluviales antiques.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-17": {
+    "categorie": "Sciences",
+    "texte": "Le dioxyde de carbone est un gaz à effet de serre.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/a-guide-to-climate-change/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-18": {
+    "categorie": "Technologies",
+    "texte": "Denis Papin a conçu un ancêtre de l’autocuiseur.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-19": {
+    "categorie": "Animaux",
+    "texte": "Les arthropodes existent depuis plus de 400 millions d’années.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-20": {
+    "categorie": "Astronomie",
+    "texte": "Les missions Apollo ont rapporté sur Terre des échantillons de roches lunaires.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-21": {
+    "categorie": "Corps humain",
+    "texte": "Le calcium contribue au maintien d’une ossature solide.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/bonediseases.html",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-22": {
+    "categorie": "Culture",
+    "texte": "Le saxophone combine une anche avec un corps métallique.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/list/10-inventions-that-changed-your-world",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-23": {
+    "categorie": "Géographie",
+    "texte": "Les dorsales océaniques sont des zones où se forme de la croûte océanique.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-24": {
+    "categorie": "Histoire",
+    "texte": "Des embarcations à voile naviguaient sur le Nil dans l’Antiquité.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-25": {
+    "categorie": "Sciences",
+    "texte": "Les satellites participent à la surveillance du climat terrestre.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/a-guide-to-climate-change/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-26": {
+    "categorie": "Technologies",
+    "texte": "Thomas Savery a développé une pompe à vapeur.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-27": {
+    "categorie": "Animaux",
+    "texte": "Les antennes des insectes permettent notamment de détecter des signaux chimiques.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-28": {
+    "categorie": "Astronomie",
+    "texte": "Douze astronautes ont marché sur la Lune pendant le programme Apollo.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-29": {
+    "categorie": "Corps humain",
+    "texte": "La vitamine D participe à la santé des os.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/bonediseases.html",
+    "statut": "source_documentaire_a_relire"
+  },
+  "09-30": {
+    "categorie": "Culture",
+    "texte": "La photographie a connu des progrès majeurs au XIXe siècle.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/list/10-inventions-that-changed-your-world",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-01": {
+    "categorie": "Géographie",
+    "texte": "La croûte océanique peut être recyclée dans les zones de subduction.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-02": {
+    "categorie": "Histoire",
+    "texte": "La métallurgie du fer s’est largement diffusée après l’âge du bronze.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-03": {
+    "categorie": "Sciences",
+    "texte": "Les chercheurs étudient les climats anciens pour comprendre les changements actuels.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/a-guide-to-climate-change/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-04": {
+    "categorie": "Technologies",
+    "texte": "Jethro Tull a conçu un semoir mécanique.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-05": {
+    "categorie": "Animaux",
+    "texte": "Les libellules font partie des insectes possédant deux paires d’ailes.",
+    "source": "SMITH",
+    "url": "https://naturalhistory.si.edu/education/teaching-resources/life-science/what-insect",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-06": {
+    "categorie": "Astronomie",
+    "texte": "Mars possède deux petites lunes nommées Phobos et Déimos.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-07": {
+    "categorie": "Corps humain",
+    "texte": "L’activité physique contribue à la santé osseuse.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/bonediseases.html",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-08": {
+    "categorie": "Culture",
+    "texte": "Le daguerréotype est une technique photographique du XIXe siècle.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/list/10-inventions-that-changed-your-world",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-09": {
+    "categorie": "Géographie",
+    "texte": "La croûte continentale est généralement plus épaisse que la croûte océanique.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-10": {
+    "categorie": "Histoire",
+    "texte": "La poudre à canon a été inventée en Chine.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-11": {
+    "categorie": "Sciences",
+    "texte": "Le cycle du carbone implique l’atmosphère, les océans et les êtres vivants.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/a-guide-to-climate-change/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-12": {
+    "categorie": "Technologies",
+    "texte": "Abraham Darby a utilisé du coke pour produire du fer.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-13": {
+    "categorie": "Animaux",
+    "texte": "Le paresseux à trois doigts descend parfois au sol pour déféquer.",
+    "source": "SMITH",
+    "url": "https://www.si.edu/stories/peek-six-animals-smithsonian",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-14": {
+    "categorie": "Astronomie",
+    "texte": "Phobos et Déimos ont des formes irrégulières.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-15": {
+    "categorie": "Corps humain",
+    "texte": "L’ostéoporose fragilise les os et augmente le risque de fracture.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/bonediseases.html",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-16": {
+    "categorie": "Culture",
+    "texte": "Les premiers procédés photographiques exigeaient de longues expositions.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/list/10-inventions-that-changed-your-world",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-17": {
+    "categorie": "Géographie",
+    "texte": "La croûte continentale peut conserver des roches très anciennes.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-18": {
+    "categorie": "Histoire",
+    "texte": "La poudre à canon a d’abord été employée dans des dispositifs pyrotechniques et militaires.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-19": {
+    "categorie": "Sciences",
+    "texte": "La combustion du charbon et du pétrole émet du dioxyde de carbone.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/a-guide-to-climate-change/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-20": {
+    "categorie": "Technologies",
+    "texte": "John Hadley a mis au point un instrument de navigation pour mesurer la latitude.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-21": {
+    "categorie": "Animaux",
+    "texte": "Des algues peuvent se développer dans le pelage des paresseux.",
+    "source": "SMITH",
+    "url": "https://www.si.edu/stories/peek-six-animals-smithsonian",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-22": {
+    "categorie": "Astronomie",
+    "texte": "Phobos se rapproche progressivement de Mars.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-23": {
+    "categorie": "Corps humain",
+    "texte": "Certaines maladies osseuses sont liées à des facteurs génétiques ou nutritionnels.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/bonediseases.html",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-24": {
+    "categorie": "Culture",
+    "texte": "La photographie a progressivement rendu possible la conservation d’images du quotidien.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/list/10-inventions-that-changed-your-world",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-25": {
+    "categorie": "Géographie",
+    "texte": "Les frontières de plaques concentrent de nombreux volcans.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-26": {
+    "categorie": "Histoire",
+    "texte": "Les techniques anciennes ont préparé de nombreuses innovations modernes.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/story/history-of-technology-timeline",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-27": {
+    "categorie": "Sciences",
+    "texte": "Le réchauffement climatique modifie les températures moyennes et les précipitations.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/kids/earth/a-guide-to-climate-change/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-28": {
+    "categorie": "Technologies",
+    "texte": "John Harrison est associé au chronomètre de marine.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-29": {
+    "categorie": "Animaux",
+    "texte": "Certains papillons de nuit vivent dans le pelage des paresseux.",
+    "source": "SMITH",
+    "url": "https://www.si.edu/stories/peek-six-animals-smithsonian",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-30": {
+    "categorie": "Astronomie",
+    "texte": "Pluton possède cinq lunes connues.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "10-31": {
+    "categorie": "Corps humain",
+    "texte": "Le cartilage amortit les contacts entre les os dans de nombreuses articulations.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/article/004015.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-01": {
+    "categorie": "Culture",
+    "texte": "Les instruments de musique modernes mêlent souvent des principes techniques anciens.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/list/10-inventions-that-changed-your-world",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-02": {
+    "categorie": "Géographie",
+    "texte": "Les frontières de plaques concentrent de nombreux séismes.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-03": {
+    "categorie": "Histoire",
+    "texte": "Imhotep est associé à l’architecture monumentale de l’Égypte ancienne.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-04": {
+    "categorie": "Sciences",
+    "texte": "Les satellites de la NASA suivent certains polluants atmosphériques.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/explore/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-05": {
+    "categorie": "Technologies",
+    "texte": "Benjamin Franklin a développé un modèle de poêle de chauffage.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-06": {
+    "categorie": "Animaux",
+    "texte": "Les chercheurs étudient les relations entre paresseux, algues et insectes.",
+    "source": "SMITH",
+    "url": "https://www.si.edu/stories/peek-six-animals-smithsonian",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-07": {
+    "categorie": "Astronomie",
+    "texte": "Des lunes existent autour d’objets au-delà de Neptune.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-08": {
+    "categorie": "Corps humain",
+    "texte": "Le liquide synovial contribue au fonctionnement des articulations.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/article/004015.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-09": {
+    "categorie": "Culture",
+    "texte": "Les premières technologies de pierre servaient à couper et à écraser des matériaux.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/list/10-inventions-that-changed-your-world",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-10": {
+    "categorie": "Géographie",
+    "texte": "La mer Rouge est un exemple de bassin lié à l’écartement de plaques.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-11": {
+    "categorie": "Histoire",
+    "texte": "Les instruments de mesure du temps ont précédé les horloges mécaniques.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-12": {
+    "categorie": "Sciences",
+    "texte": "Les satellites aident à mesurer les variations du niveau marin.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/explore/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-13": {
+    "categorie": "Technologies",
+    "texte": "Benjamin Huntsman a amélioré la production d’acier au creuset.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-14": {
+    "categorie": "Animaux",
+    "texte": "Le rat-taupe nu peut supporter de longues périodes de très faible oxygénation.",
+    "source": "SMITH",
+    "url": "https://www.si.edu/stories/peek-six-animals-smithsonian",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-15": {
+    "categorie": "Astronomie",
+    "texte": "Les lunes de Saturne portent des noms issus de plusieurs traditions mythologiques.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-16": {
+    "categorie": "Corps humain",
+    "texte": "Les disques intervertébraux peuvent s’amincir avec l’âge.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/article/004015.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-17": {
+    "categorie": "Culture",
+    "texte": "Les observations du Soleil et de la Lune ont contribué à la formation des premiers calendriers.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/science/history-of-science",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-18": {
+    "categorie": "Géographie",
+    "texte": "L’océan Atlantique s’est ouvert au cours de l’histoire géologique.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-19": {
+    "categorie": "Histoire",
+    "texte": "Les innovations de navigation ont amélioré les voyages maritimes.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-20": {
+    "categorie": "Sciences",
+    "texte": "Le phytoplancton constitue une base essentielle des réseaux alimentaires marins.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/explore/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-21": {
+    "categorie": "Technologies",
+    "texte": "Jacques de Vaucanson a développé des dispositifs mécaniques pour le tissage.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-22": {
+    "categorie": "Animaux",
+    "texte": "Le Smithsonian étudie des espèces animales dans différents écosystèmes du monde.",
+    "source": "SMITH",
+    "url": "https://www.si.edu/stories/peek-six-animals-smithsonian",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-23": {
+    "categorie": "Astronomie",
+    "texte": "Certaines lunes de Saturne ont été nommées d’après des personnages de la mythologie nordique.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-24": {
+    "categorie": "Corps humain",
+    "texte": "La colonne vertébrale est constituée de vertèbres.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/article/004015.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-25": {
+    "categorie": "Culture",
+    "texte": "Les cycles saisonniers ont longtemps guidé les activités agricoles.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/science/history-of-science",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-26": {
+    "categorie": "Géographie",
+    "texte": "Les mouvements tectoniques modifient progressivement la géographie des océans.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-27": {
+    "categorie": "Histoire",
+    "texte": "L’histoire des inventions comporte de nombreux perfectionnements successifs.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-28": {
+    "categorie": "Sciences",
+    "texte": "Le phytoplancton participe à l’absorption du dioxyde de carbone.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/explore/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-29": {
+    "categorie": "Technologies",
+    "texte": "Richard Arkwright a contribué à mécaniser la filature.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "11-30": {
+    "categorie": "Animaux",
+    "texte": "Les collections d’histoire naturelle du Smithsonian comptent des millions de spécimens.",
+    "source": "SMITH",
+    "url": "https://www.si.edu/stories/peek-six-animals-smithsonian",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-01": {
+    "categorie": "Astronomie",
+    "texte": "Les lunes de Mars sont de petits corps sombres et criblés de cratères.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-02": {
+    "categorie": "Corps humain",
+    "texte": "La masse musculaire peut diminuer avec l’âge.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/article/004015.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-03": {
+    "categorie": "Culture",
+    "texte": "La science moderne repose notamment sur l’observation et l’examen critique des hypothèses.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/science/history-of-science",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-04": {
+    "categorie": "Géographie",
+    "texte": "Les cratères d’impact témoignent de collisions avec des objets extraterrestres.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-05": {
+    "categorie": "Histoire",
+    "texte": "Les métiers à tisser ont évolué pendant plusieurs siècles.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-06": {
+    "categorie": "Sciences",
+    "texte": "Les observations spatiales contribuent à surveiller les feux de forêt.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/explore/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-07": {
+    "categorie": "Technologies",
+    "texte": "Nicolas-Joseph Cugnot a construit un véhicule mû par la vapeur.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-08": {
+    "categorie": "Animaux",
+    "texte": "Les collections du Smithsonian comprennent des millions d’insectes.",
+    "source": "SMITH",
+    "url": "https://www.si.edu/stories/peek-six-animals-smithsonian",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-09": {
+    "categorie": "Astronomie",
+    "texte": "Les satellites naturels peuvent aussi orbiter autour de corps transneptuniens.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-10": {
+    "categorie": "Corps humain",
+    "texte": "Les tendons et les muscles participent au mouvement des articulations.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/article/004015.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-11": {
+    "categorie": "Culture",
+    "texte": "Les sociétés anciennes ont étudié les régularités du monde naturel.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/science/history-of-science",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-12": {
+    "categorie": "Géographie",
+    "texte": "L’érosion peut effacer progressivement des traces de phénomènes géologiques anciens.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-13": {
+    "categorie": "Histoire",
+    "texte": "La production de papier a transformé la transmission du savoir.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-14": {
+    "categorie": "Sciences",
+    "texte": "Les scientifiques étudient la circulation océanique pour comprendre le climat.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/explore/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-15": {
+    "categorie": "Technologies",
+    "texte": "David Bushnell a conçu un sous-marin à propulsion manuelle.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-16": {
+    "categorie": "Animaux",
+    "texte": "Les musées d’histoire naturelle contribuent à documenter la biodiversité.",
+    "source": "SMITH",
+    "url": "https://www.si.edu/stories/peek-six-animals-smithsonian",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-17": {
+    "categorie": "Astronomie",
+    "texte": "Les plus grandes lunes reçoivent généralement un nom officiel après leur découverte.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-18": {
+    "categorie": "Corps humain",
+    "texte": "Les os peuvent perdre une partie de leurs minéraux en vieillissant.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/article/004015.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-19": {
+    "categorie": "Culture",
+    "texte": "Les phénomènes astronomiques ont inspiré des interprétations culturelles variées.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/science/history-of-science",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-20": {
+    "categorie": "Géographie",
+    "texte": "Les continents ont changé de position au cours des temps géologiques.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-21": {
+    "categorie": "Histoire",
+    "texte": "L’imprimerie a facilité la diffusion de textes en Europe.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-22": {
+    "categorie": "Sciences",
+    "texte": "Les missions spatiales permettent de suivre les changements des glaciers.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/explore/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-23": {
+    "categorie": "Technologies",
+    "texte": "Samuel Crompton a mis au point une machine de filature appelée mule-jenny.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-24": {
+    "categorie": "Animaux",
+    "texte": "Les collections scientifiques peuvent préserver des spécimens d’espèces rares.",
+    "source": "SMITH",
+    "url": "https://www.si.edu/stories/peek-six-animals-smithsonian",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-25": {
+    "categorie": "Astronomie",
+    "texte": "La Lune conserve des traces géologiques de l’histoire ancienne du Système solaire.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-26": {
+    "categorie": "Corps humain",
+    "texte": "Le cerveau coordonne une grande partie des mouvements du corps.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/article/004015.htm",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-27": {
+    "categorie": "Culture",
+    "texte": "L’histoire des sciences montre l’évolution des méthodes de mesure et d’explication.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/science/history-of-science",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-28": {
+    "categorie": "Géographie",
+    "texte": "La surface terrestre évolue sous l’effet de la tectonique et de l’érosion.",
+    "source": "USGS",
+    "url": "https://pubs.usgs.gov/publication/i2800",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-29": {
+    "categorie": "Histoire",
+    "texte": "La mécanisation textile a joué un rôle important dans l’industrialisation.",
+    "source": "BRIT",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-30": {
+    "categorie": "Sciences",
+    "texte": "Les satellites peuvent observer les phénomènes météorologiques à grande échelle.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/explore/",
+    "statut": "source_documentaire_a_relire"
+  },
+  "12-31": {
+    "categorie": "Technologies",
+    "texte": "Jonathan Hornblower a développé une machine à vapeur composée.",
+    "source": "Britannica",
+    "url": "https://www.britannica.com/technology/invention-technology/A-chronology-of-invention",
+    "statut": "source_documentaire_a_relire"
+  }
+}

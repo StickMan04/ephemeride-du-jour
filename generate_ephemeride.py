@@ -387,7 +387,21 @@ def proverbe_du_jour():
 
 
 proverbe = proverbe_du_jour()
-curiosite = curiosite_du_jour()
+def curiosite_documentee_du_jour():
+    path = ROOT / "data" / "curiosites_documentees.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        entry = data.get(MD, {})
+        if entry.get("texte") and entry.get("url"):
+            print("Curiosité: base documentée locale")
+            return entry["texte"]
+    except (OSError, ValueError, TypeError) as exc:
+        print(f"Curiosité documentée indisponible: {exc}")
+    print("Curiosité: base existante de secours")
+    return curiosite_du_jour()
+
+
+curiosite = curiosite_documentee_du_jour()
 moon_percentage_text = f"{astro['moon_percentage']:.2f}".replace(".", ",")
 
 ctx = {
