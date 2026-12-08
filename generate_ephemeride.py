@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import html as html_lib
+import random
 import os
 import re
 import smtplib
@@ -107,6 +109,7 @@ def sun_and_moon_data():
         return {
             "sunrise": datetime.fromisoformat(today_data["sunrise"]).strftime("%H h %M"),
             "sunset": datetime.fromisoformat(today_data["sunset"]).strftime("%H h %M"),
+            "zenith": datetime.fromisoformat(today_data["solar_noon"]).strftime("%H h %M"),
             "day_length": format_duration(today_length),
             "daylight_difference": format_daylight_difference(today_length - yesterday_length),
             "moon_phase": phase,
@@ -118,6 +121,7 @@ def sun_and_moon_data():
         return {
             "sunrise": "indisponible",
             "sunset": "indisponible",
+            "zenith": "indisponible",
             "day_length": "indisponible",
             "daylight_difference": "comparaison indisponible",
             "moon_phase": "indisponible",
@@ -231,6 +235,67 @@ def load_json_file(path, default):
         return default
 
 
+
+# Sources éditoriales facultatives : une indisponibilité n'empêche pas l'envoi.
+MON_POEME = "https://www.mon-poeme.fr/dicton-du-jour/"
+WIKISOURCE = "https://fr.wikisource.org/wiki/Quelque_six_mille_proverbes/Proverbes_fran%C3%A7ais"
+CURIOSITES = "https://www.365curiosites.com/toutes-les-pepites/"
+
+
+def dicton_depuis_mon_poeme():
+    """Lit un court dicton associé au jour si la page est accessible."""
+    try:
+        r = requests.get(MON_POEME, headers=HEADERS, timeout=12)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+        # La page liste les dates par rubrique (ex. « Le dicton du 8 décembre »).
+        day_pattern = re.compile(rf"\b{TODAY.day}(?:er)?\s+{FR_MONTHS[TODAY.month-1]}\b", re.I)
+        for tag in soup.find_all(["h2", "h3", "h4", "strong", "b"]):
+            title = tag.get_text(" ", strip=True)
+            if "dicton" not in title.lower() or not day_pattern.search(title):
+                continue
+            for node in tag.next_elements:
+                if getattr(node, "name", None) in ("h2", "h3", "h4") and node is not tag:
+                    break
+                if getattr(node, "name", None) in ("p", "li"):
+                    text = " ".join(node.get_text(" ", strip=True).split())
+                    if 15 <= len(text) <= 190 and "dicton" not in text.lower():
+                        return text
+    except Exception as exc:
+        print(f"Dicton Mon-Poème indisponible : {type(exc).__name__}")
+    return None
+
+
+def proverbe_depuis_wikisource():
+    """Sélection stable d'un proverbe bref issu du recueil ancien."""
+    try:
+        r = requests.get(WIKISOURCE, headers=HEADERS, timeout=12)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+        body = soup.select_one(".mw-parser-output") or soup
+        options = []
+        for li in body.select("li"):
+            text = " ".join(li.get_text(" ", strip=True).split())
+            text = re.sub(r"^\d+\.\s*", "", text)
+            if 20 <= len(text) <= 115 and not text.startswith(("Cf.", "Catégorie", "Modifier")):
+                options.append(text)
+        if options:
+            return options[TODAY.timetuple().tm_yday % len(options)]
+    except Exception as exc:
+        print(f"Proverbes Wikisource indisponibles : {type(exc).__name__}")
+    return None
+
+
+def curiosite_du_jour():
+    """Curiosités rédigées localement ; pas de reprise de textes tiers."""
+    entries = json.loads((ROOT / "data" / "curiosites.json").read_text(encoding="utf-8"))
+    return entries[(TODAY.timetuple().tm_yday - 1) % len(entries)]
+
+
+def escape(value):
+    return html_lib.escape(str(value), quote=False)
+
+
 dictons = load_json_file(ROOT / "data" / "dictons.json", {"default": "Chaque jour apporte son enseignement."})
 proverbes = load_json_file(ROOT / "data" / "proverbes.json", {"default": "À chaque jour suffit sa peine."})
 
@@ -242,8 +307,9 @@ zodiac_emoji, sign, decan = zodiac(TODAY)
 full_date = f"{FR_DAYS[TODAY.weekday()]} {TODAY.day} {FR_MONTHS[TODAY.month - 1]} {TODAY.year}".capitalize()
 day_of_year = TODAY.timetuple().tm_yday
 remaining = (date(TODAY.year, 12, 31) - TODAY).days
-dicton = dictons.get(MD, dictons.get("default", "Chaque jour apporte son enseignement."))
-proverbe = proverbes.get(MD, proverbes.get("default", "À chaque jour suffit sa peine."))
+dicton = dicton_depuis_mon_poeme() or dictons.get(MD, dictons.get("default", "Chaque jour apporte son enseignement."))
+proverbe = proverbe_depuis_wikisource() or proverbes.get(MD, proverbes.get("default", "À chaque jour suffit sa peine."))
+curiosite = curiosite_du_jour()
 moon_percentage_text = f"{astro['moon_percentage']:.2f}".replace(".", ",")
 
 ctx = {
@@ -255,6 +321,7 @@ ctx = {
     "saint": saint,
     "dicton": dicton,
     "proverbe": proverbe,
+    "curiosite": curiosite,
     "city": CFG["ville"],
     "event": event,
     "event_url": event_url,
@@ -275,14 +342,15 @@ TEMPLATE = Template(r'''<!doctype html>
 <header class="hero"><div>ÉPHÉMÉRIDE DU JOUR</div><h1>{{ full_date }}</h1><p class="date">Semaine {{ week }} · {{ day_of_year }}ᵉ jour de l’année</p></header>
 <section class="grid">
 <article class="card"><h2>⌛ Compte à rebours</h2><div class="big">{{ remaining }} jour{% if remaining != 1 %}s{% endif %}</div><p>avant la fin de l’année</p></article>
-<article class="card"><h2>🎉 Fêtes et saints</h2><p>Nous fêtons {{ saint }}</p></article>
-<article class="card"><h2>💬 Dicton du jour</h2><p>« {{ dicton }} »</p></article>
-<article class="card"><h2>📖 Proverbe du jour</h2><p>« {{ proverbe }} »</p></article>
-<article class="card"><h2>🌅 Soleil à {{ city }}</h2><p>Lever : <b>{{ sunrise }}</b><br>Coucher : <b>{{ sunset }}</b><br>Durée d’ensoleillement : <b>{{ day_length }}</b><br><span class="source">{{ daylight_difference }}</span></p></article>
-<article class="card"><h2>🌙 Phase lunaire</h2><p><b>{{ moon_emoji }} {{ moon_phase }}</b><br>Pleine à : <b>{{ moon_percentage_text }} %</b></p></article>
-<article class="card"><h2>📜 Événement historique</h2><p>{{ event }}</p>{% if event_url %}<a href="{{ event_url }}">En savoir plus</a>{% endif %}</article>
+<article class="card"><h2>🎉 Fêtes et saints</h2><p><strong>Nous fêtons :</strong> {{ saint }}</p></article>
+<article class="card"><h2>💬 Dicton du jour</h2><p><strong>Dicton du jour :</strong> « {{ dicton }} »</p></article>
+<article class="card"><h2>📖 Proverbe du jour</h2><p><strong>Proverbe du jour :</strong> « {{ proverbe }} »</p></article>
+<article class="card"><h2>🌅 Soleil à {{ city }}</h2><p>🌅 &nbsp;Lever : {{ sunrise }}<br>🌇 &nbsp;Coucher : {{ sunset }}<br><strong>Durée d’ensoleillement :</strong> {{ day_length }}<br><strong>Zénith :</strong> {{ zenith }}<br><span class="source">{{ daylight_difference }}</span></p></article>
+<article class="card"><h2>🌙 Phase lunaire</h2><p><strong>Phase lunaire :</strong> {{ moon_emoji }} {{ moon_phase }}<br>Pleine à : <b>{{ moon_percentage_text }} %</b></p></article>
+<article class="card"><h2>📜 Événement historique</h2><p><strong>Événement historique :</strong> {{ event }}</p>{% if event_url %}<a href="{{ event_url }}">En savoir plus</a>{% endif %}</article>
 {% if celebrations %}<article class="card"><h2>🥳 Que célèbre-t-on aujourd’hui ?</h2><ul>{% for item in celebrations %}<li>{{ item }}</li>{% endfor %}</ul></article>{% endif %}
-<article class="card"><h2>{{ zodiac_emoji }} Signe astrologique</h2><p>Les personnes nées ce jour sont du signe du <b>{{ sign }}</b>, {{ decan_text }}.</p></article>
+<article class="card"><h2>🧠 Curiosité du jour</h2><p><strong>Curiosité du jour :</strong> {{ curiosite }}</p></article>
+<article class="card"><h2>{{ zodiac_emoji }} Signe astrologique</h2><p><strong>Les personnes nées ce jour sont du signe du :</strong> {{ sign }}, {{ decan_text }}.</p></article>
 </section><footer>Généré le {{ generated }} · Sources : Nominis, Nations Unies, Sunrise-Sunset.org et Wikipédia</footer>
 </main></body></html>''')
 
@@ -297,18 +365,35 @@ celebration_section = ""
 if celebrations:
     celebration_section = "\n🥳 Que célèbre-t-on aujourd’hui ? " + " ; ".join(celebrations) + "\n"
 
+# HTML Telegram : uniquement les libellés en gras, jamais les valeurs.
+celebration_section = ""
+if celebrations:
+    celebration_section = "\n🥳 <b>Que célèbre-t-on aujourd’hui ?</b> " + escape(" ; ".join(celebrations)) + "\n"
+
 summary = (
-    f"🌞 L’ÉPHÉMÉRIDE DU JOUR\n\n📅 {full_date}\n"
+    f"🌞 L’ÉPHÉMÉRIDE DU JOUR\n\n📅 {escape(full_date)}\n"
     f"Semaine {TODAY.isocalendar().week} • {day_of_year}ᵉ jour de l’année\n\n"
-    f"⌛ {remaining} jour{'s' if remaining != 1 else ''} avant la fin de l’année\n\n"
-    f"🎉 Nous fêtons {saint}\n\n💬 Dicton du jour : « {dicton} »\n\n"
-    f"📖 Proverbe du jour : « {proverbe} »\n\n🌅 Soleil à {CFG['ville']}\n"
-    f"Lever : {astro['sunrise']}\nCoucher : {astro['sunset']}\n"
-    f"Durée d’ensoleillement : {astro['day_length']}\n{astro['daylight_difference']}\n\n"
-    f"🌙 Phase lunaire : {astro['moon_emoji']} {astro['moon_phase']}\n"
-    f"Pleine à : {moon_percentage_text} %\n\n📜 Événement historique : {event}\n"
-    f"{celebration_section}\n{zodiac_emoji} Les personnes nées ce jour sont du signe du {sign}, {decan_label(decan)}."
+    f"⌛ {remaining} jours avant la fin de l’année\n\n"
+    f"🎉 <b>Nous fêtons :</b> {escape(saint)}\n\n"
+    f"💬 <b>Dicton du jour :</b> « {escape(dicton)} »\n\n"
+    f"📖 <b>Proverbe du jour :</b> « {escape(proverbe)} »\n\n"
+    f"☀️ <b>Soleil à {escape(CFG['ville'])} :</b>\n"
+    f"    🌅 Lever : {escape(astro['sunrise'])}\n"
+    f"    🌇 Coucher : {escape(astro['sunset'])}\n"
+    f"<b>Durée d’ensoleillement :</b> {escape(astro['day_length'])}\n"
+    f"{escape(astro['daylight_difference'])}\n"
+    f"<b>Zénith :</b> {escape(astro['zenith'])}\n\n"
+    f"🌙 <b>Phase lunaire :</b> {astro['moon_emoji']} {escape(astro['moon_phase'])}\n"
+    f"Pleine à : {moon_percentage_text} %\n\n"
+    f"📜 <b>Événement historique :</b> {escape(event)}\n"
+    f"{celebration_section}\n"
+    f"🧠 <b>Curiosité du jour :</b> {escape(curiosite)}\n\n"
+    f"{zodiac_emoji} <b>Les personnes nées ce jour sont du signe du :</b> "
+    f"{escape(sign)}, {escape(decan_label(decan))}."
 )
+
+# Pour les autres canaux, convertir le HTML en texte lisible.
+plain_summary = BeautifulSoup(summary, "html.parser").get_text()
 
 # Telegram is the primary channel. A configured failure stops the workflow visibly.
 telegram_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
@@ -317,7 +402,7 @@ print(f"Telegram configuration: token={'present' if telegram_token else 'absent'
 if telegram_token and telegram_chat_id:
     response = requests.post(
         f"https://api.telegram.org/bot{telegram_token}/sendMessage",
-        json={"chat_id": telegram_chat_id, "text": summary, "disable_web_page_preview": True},
+        json={"chat_id": telegram_chat_id, "text": summary, "parse_mode": "HTML", "disable_web_page_preview": True},
         timeout=30,
     )
     if not response.ok:
@@ -335,7 +420,7 @@ phone = os.getenv("CALLMEBOT_PHONE", "").strip()
 callmebot_key = os.getenv("CALLMEBOT_APIKEY", "").strip()
 if phone and callmebot_key:
     try:
-        response = requests.get("https://api.callmebot.com/whatsapp.php", params={"phone": phone, "text": summary, "apikey": callmebot_key}, timeout=30)
+        response = requests.get("https://api.callmebot.com/whatsapp.php", params={"phone": phone, "text": plain_summary, "apikey": callmebot_key}, timeout=30)
         response.raise_for_status()
         print("WhatsApp: sent")
     except Exception as exc:
@@ -352,7 +437,7 @@ smtp_port = int(os.getenv("SMTP_PORT", "587"))
 if smtp_host and smtp_user and smtp_password and email_to:
     recipients = [item.strip() for item in email_to.split(",") if item.strip()]
     try:
-        message = MIMEText(summary, "plain", "utf-8")
+        message = MIMEText(plain_summary, "plain", "utf-8")
         message["Subject"] = f"Éphéméride - {full_date}"
         message["From"] = smtp_user
         message["To"] = ", ".join(recipients)
