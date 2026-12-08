@@ -351,7 +351,22 @@ zodiac_emoji, sign, decan = zodiac(TODAY)
 full_date = f"{FR_DAYS[TODAY.weekday()]} {TODAY.day} {FR_MONTHS[TODAY.month - 1]} {TODAY.year}".capitalize()
 day_of_year = TODAY.timetuple().tm_yday
 remaining = (date(TODAY.year, 12, 31) - TODAY).days
-dicton = dicton_depuis_mon_poeme() or dictons.get(MD, dictons.get("default", "Chaque jour apporte son enseignement."))
+def dicton_du_jour():
+    """Base locale d'abord ; Mon-Poème seulement en secours."""
+    value = dictons.get(MD)
+    if isinstance(value, dict):
+        value = value.get("texte")
+    if isinstance(value, str) and value.strip():
+        print("Dicton: base locale")
+        return value.strip()
+    print("Dicton: secours Mon-Poème")
+    fallback = dicton_depuis_mon_poeme()
+    if isinstance(fallback, str) and fallback.strip():
+        return fallback.strip()
+    return "Chaque jour apporte son enseignement."
+
+
+dicton = dicton_du_jour()
 # La base locale est prioritaire. Wikisource n'est consulté qu'en secours.
 def proverbe_du_jour():
     entree = proverbes.get(MD)

@@ -1,0 +1,3317 @@
+{
+  "01-01": {
+    "texte": "A nouvelle année, bonne et heureuse santé.",
+    "date": "01-01",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "01-02": {
+    "texte": "Le temps du deux janvier présage celui de septembre.",
+    "date": "01-02",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "01-03": {
+    "texte": "Sainte-Geneviève ne sort point, si Saint-Marcel ne la rejoint.",
+    "date": "01-03",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-04": {
+    "texte": "Le jour de Saint-Odilon, souvent n'amène rien de bon.",
+    "date": "01-04",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-05": {
+    "texte": "À la Saint-Gerlac, le temps froid et serein annonce une bonne année.",
+    "date": "01-05",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "source_date_documentee_a_relire",
+    "note_revision": "Saison hivernale et rubrique du 5 janvier"
+  },
+  "01-06": {
+    "texte": "Beaux jours aux Rois, blé jusqu'au toit.",
+    "date": "01-06",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "01-07": {
+    "texte": "S'il gèle à la Saint-Raymond, l'hiver est encore long.",
+    "date": "01-07",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-08": {
+    "texte": "Temps de Saint-Lucien, temps de chien.",
+    "date": "01-08",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-09": {
+    "texte": "Saint-Julien brise la glace, s'il ne la brise c'est elle qui l'embrasse.",
+    "date": "01-09",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-10": {
+    "texte": "Entre le 10 et le 20 janvier, les plus constants sont les chapiers.",
+    "date": "01-10",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "01-11": {
+    "texte": "À la Saint-Paulin, gelée blanche fait du vin.",
+    "date": "01-11",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "source_date_documentee_a_relire",
+    "note_revision": "Remplace les hirondelles en janvier"
+  },
+  "01-12": {
+    "texte": "Arcade et Hilaire gèlent les rivières.",
+    "date": "01-12",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "01-13": {
+    "texte": "Soleil au jour de Saint-Hilaire, fends du bois pour ton hiver.",
+    "date": "01-13",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-14": {
+    "texte": "Soleil de Sainte-Nina, pour un long hiver rentre ton bois.",
+    "date": "01-14",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-15": {
+    "texte": "S'il gèle à la Saint-Maur, la moitié de l'hiver est dehors.",
+    "date": "01-15",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-16": {
+    "texte": "Prépare pour Saint-Marcel, tes graines nouvelles.",
+    "date": "01-16",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-17": {
+    "texte": "À la Sainte-Rose, pour le travailleur pas de pause.",
+    "date": "01-17",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-18": {
+    "texte": "Saint-Pierre pluvieux est pour trente jours dangereux.",
+    "date": "01-18",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-19": {
+    "texte": "Janvier le frileux, février le grésilleux.",
+    "date": "01-19",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "01-20": {
+    "texte": "À la Saint-Sébastien, l'hiver reprend ou se casse les dents.",
+    "date": "01-20",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-21": {
+    "texte": "Jour de Saint-Agnès, jamais trop de froid ne laisse.",
+    "date": "01-21",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-22": {
+    "texte": "Si le jour de Saint-Vincent le soleil est clairvoyant, il y aura beaucoup de jus au sarment.",
+    "date": "01-22",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-23": {
+    "texte": "Saint-Barnard ensoleillé rend le vigneron gai.",
+    "date": "01-23",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-24": {
+    "texte": "Si janvier est doux comme février, février est rude comme janvier.",
+    "date": "01-24",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "01-25": {
+    "texte": "Saint-Vincent clair et Saint-Paul trouble, mettent le vin dans la gourde.",
+    "date": "01-25",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-26": {
+    "texte": "La Sainte-Mélanie, de la pluie en veut mie.",
+    "date": "01-26",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-27": {
+    "texte": "Saint-Julien brise la glace, s'il ne la brise, il l'embrasse.",
+    "date": "01-27",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-28": {
+    "texte": "Saint-Charlemagne, février en armes.",
+    "date": "01-28",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-29": {
+    "texte": "S'il gèle à la Saint-Sulplice, le printemps sera propice.",
+    "date": "01-29",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-30": {
+    "texte": "Souvent à la Sainte-Martine, l'hiver reprend dès mâtines.",
+    "date": "01-30",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "01-31": {
+    "texte": "Souvent fin janvier ne remplit pas le panier.",
+    "date": "01-31",
+    "mois": "janvier",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-janvier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "02-01": {
+    "texte": "À la Saint-Ignace l'eau est de glace.",
+    "date": "02-01",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "02-02": {
+    "texte": "Soleil au 2 février, l'hiver sera prolongé.",
+    "date": "02-02",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "02-03": {
+    "texte": "Au lendemain de la Saint-Blaise, assez souvent l'hiver s'apaise.",
+    "date": "02-03",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-04": {
+    "texte": "À Sainte-Véronique, les marchands de marrons plient boutique.",
+    "date": "02-04",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-05": {
+    "texte": "À la Sainte-Agathe, touche si l'oie a l'œuf ; si elle ne l'à, fais-la rôtir.",
+    "date": "02-05",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-06": {
+    "texte": "À la Saint-Gaston, surveille tes bourgeons.",
+    "date": "02-06",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-07": {
+    "texte": "Si février ne févrière pas, tout mois de l'an peu ou prou le fera.",
+    "date": "02-07",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "02-08": {
+    "texte": "À la Sainte-Jacqueline, froid et bruine.",
+    "date": "02-08",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-09": {
+    "texte": "Si du chanvre tu veux récolter, au carnaval faut danser.",
+    "date": "02-09",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "02-10": {
+    "texte": "Quand février commence en lion, il finit comme un mouton.",
+    "date": "02-10",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "02-11": {
+    "texte": "Février, bon mois, pour semer carottes et pois.",
+    "date": "02-11",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "02-12": {
+    "texte": "Saint-Félix et la Présentation amènent le froid pour de bon.",
+    "date": "02-12",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-13": {
+    "texte": "De Sainte-Béatrice la nuée assure six semaines mouillées.",
+    "date": "02-13",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-14": {
+    "texte": "À la Saint-Valentin, tous les vents sont marins.",
+    "date": "02-14",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-15": {
+    "texte": "Le quinze février considère quel temps il fait ; tel temps espère.",
+    "date": "02-15",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "02-16": {
+    "texte": "À la Sainte-Julienne, faut toujours que le soleil vienne.",
+    "date": "02-16",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-17": {
+    "texte": "Février trop doux présage un printemps froid.",
+    "date": "02-17",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": false,
+    "statut": "source_date_documentee_a_relire",
+    "note_revision": "Proverbe saisonnier du recueil de février, association au 17 à relire"
+  },
+  "02-18": {
+    "texte": "À la Saint-Alexandre, finies les cendres.",
+    "date": "02-18",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-19": {
+    "texte": "À la Saint-Siméon, la neige et les tisons.",
+    "date": "02-19",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-20": {
+    "texte": "Souvent à la Sainte-Aimée, la campagne est enneigée.",
+    "date": "02-20",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-21": {
+    "texte": "Il est trop tard à la Saint-Pépin, pour planter les arbres à pépins.",
+    "date": "02-21",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-22": {
+    "texte": "Le temps qu'il fait le jour de la Sainte-Isabelle, dure jusqu'aux Rameaux.",
+    "date": "02-22",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-23": {
+    "texte": "Souvent à la Saint-Lazare, le froid gagne ou file à la montagne.",
+    "date": "02-23",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-24": {
+    "texte": "À la Saint-Modeste, repique tes choux s'il t'en reste.",
+    "date": "02-24",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-25": {
+    "texte": "S'il fait beau et sec à la Saint-Roméo, garde du foin pour tes chevaux.",
+    "date": "02-25",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-26": {
+    "texte": "Vents forts à la Saint-Nestor, bon vin à la Saint-Marcellin.",
+    "date": "02-26",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-27": {
+    "texte": "À la Sainte-Honorine, bourgeonne l'aubépine.",
+    "date": "02-27",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "02-28": {
+    "texte": "Si février chaud par aventure, à Pâques il remet sa froidure.",
+    "date": "02-28",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "02-29": {
+    "texte": "En l'année bissextile, garde du blé pour l'an qui suit.",
+    "date": "02-29",
+    "mois": "février",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-fevrier/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-01": {
+    "texte": "Quand mars bien mouillé sera, bière de lui se recueillera.",
+    "date": "03-01",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-02": {
+    "texte": "À la Saint-Joavan dans nos pays, les pies commencent leur nid.",
+    "date": "03-02",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-03": {
+    "texte": "À la Saint-Guénolé, au taureau ferme le pré.",
+    "date": "03-03",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-04": {
+    "texte": "Bonhomme ne regarde jamais ton blé en mars, ta fille en mai.",
+    "date": "03-04",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-05": {
+    "texte": "Quand en mars il pleut dru, il n'a pas assez plu.",
+    "date": "03-05",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-06": {
+    "texte": "Au jour de Sainte-Colette, commence à chanter l'alouette.",
+    "date": "03-06",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-07": {
+    "texte": "Le jour de la Sainte-Félicité se voit venir avec gaieté.",
+    "date": "03-07",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-08": {
+    "texte": "Mars sec n'a jamas fait manger le pain sec.",
+    "date": "03-08",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-09": {
+    "texte": "Quand en mars il pleut, sois heureux tant que tu peux.",
+    "date": "03-09",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-10": {
+    "texte": "Si Saint-Vivien est gelé, quarante jours le jardinier aura froid aux pieds.",
+    "date": "03-10",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-11": {
+    "texte": "Bon rédeux à Saint-Euloge, voit les jeunes lapins à l'auge.",
+    "date": "03-11",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-12": {
+    "texte": "Le soleil de mars donne des rhumes tenaces.",
+    "date": "03-12",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-13": {
+    "texte": "À la Sainte-Euphrasie pointe la fraise.",
+    "date": "03-13",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-14": {
+    "texte": "Pluie de Sainte-Mahaud n'est jamais de trop.",
+    "date": "03-14",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-15": {
+    "texte": "Neige de mars brûle le bourgeon.",
+    "date": "03-15",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-16": {
+    "texte": "Mars poudreux, an malheureux.",
+    "date": "03-16",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-17": {
+    "texte": "Quand il fait doux à la Saint-Patrice, de leurs trous sortent les écrevisses.",
+    "date": "03-17",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-18": {
+    "texte": "À la Saint-Narcisse les mouches, aux pêcheurs les touches.",
+    "date": "03-18",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-19": {
+    "texte": "Qui veut bonne meulonnière, à la Saint-Joseph doit la faire.",
+    "date": "03-19",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-20": {
+    "texte": "Quand le printemps arrive, le merle chante ainsi que la grive.",
+    "date": "03-20",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-21": {
+    "texte": "Où le vent se tourne le 21 mars, il y reste jusqu'au 21 juin.",
+    "date": "03-21",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-22": {
+    "texte": "En mars les vaches au pré, si ce n'est pour manger, c'est pour s'y gratter.",
+    "date": "03-22",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-23": {
+    "texte": "Quand à glace il gèle à la Saint-Victorien, en pêches, en abricots il n'y a rien.",
+    "date": "03-23",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-24": {
+    "texte": "C'est en mars que le printemps chante, et que le rhumatisme augmente.",
+    "date": "03-24",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-25": {
+    "texte": "Quand il gèle le 25 mars, gelée toute l'année.",
+    "date": "03-25",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-26": {
+    "texte": "En mars autant de gelées, en avril autant de poussées.",
+    "date": "03-26",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-27": {
+    "texte": "Quand en mars beaucoup il tonne, apprête ton cercle et ta tonne.",
+    "date": "03-27",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-28": {
+    "texte": "À la Saint-Gontran, si la température est belle, arrivent les premières hirondelles.",
+    "date": "03-28",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-29": {
+    "texte": "De mars la verdure, mauvaise augure.",
+    "date": "03-29",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "03-30": {
+    "texte": "Souvent, la Saint-Amédée, est de mars la plus belle journée.",
+    "date": "03-30",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "03-31": {
+    "texte": "Le mois de mars est sans valeur, s'il ne laisse le seigle en fleur.",
+    "date": "03-31",
+    "mois": "mars",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mars/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-01": {
+    "texte": "En avril, ne te découvre pas d’un fil ; en mai, fais ce qu’il te plaît.",
+    "date": "04-01",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire",
+    "note_revision": "Source : rubrique du 1er avril"
+  },
+  "04-02": {
+    "texte": "Au moment où commence avril, l'esprit doit se montrer subtil.",
+    "date": "04-02",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-03": {
+    "texte": "Comme est fait le 3, il fait le mois.",
+    "date": "04-03",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-04": {
+    "texte": "Si les quatre premiers jours d'avril sont venteux, il y en aura pour quarante jours.",
+    "date": "04-04",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-05": {
+    "texte": "Fleur d'avril ne tient qu'à un fil.",
+    "date": "04-05",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-06": {
+    "texte": "Au jour de Saint-Prudence, s'il pleut, s'il vente, peu après le mouton danse.",
+    "date": "04-06",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-07": {
+    "texte": "Au sept avril, après le coucou, c’est le rossignol qui chante.",
+    "date": "04-07",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.dictonsletemps.fr/jour/7-avril/",
+    "saint_mentionne": false,
+    "statut": "source_date_documentee_a_relire",
+    "note_revision": "Date explicite, évite la référence à Jean-Baptiste"
+  },
+  "04-08": {
+    "texte": "Avril pluvieux et mai venteux, ne rendent pas le paysan disetteux.",
+    "date": "04-08",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-09": {
+    "texte": "À la Saint-Gauthier, jamais le jour entier ne passe sans quelques giboulées.",
+    "date": "04-09",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-10": {
+    "texte": "Souvent à Saint-Macaire, reviennent les giboulées d'hiver.",
+    "date": "04-10",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-11": {
+    "texte": "S'il gèle à la Saint-Stanislas, on aura deux jours de glace.",
+    "date": "04-11",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-12": {
+    "texte": "À la Saint-Jules, mauvais temps, n'est pas installé pour longtemps.",
+    "date": "04-12",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-13": {
+    "texte": "Avril frais et mai chaud, remplissent les granges jusqu'en haut.",
+    "date": "04-13",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-14": {
+    "texte": "Si Saint-Lambert est pluvieux, suivent neuf jours dangereux.",
+    "date": "04-14",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-15": {
+    "texte": "Quand à Saint-Paterne arrive la saison, la chaleur vient pour de bon.",
+    "date": "04-15",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-16": {
+    "texte": "Saint-Drogon pluvieux, an fromenteux.",
+    "date": "04-16",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-17": {
+    "texte": "Beau temps à la Saint-Anicet, est l'annonce d'un bel été.",
+    "date": "04-17",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-18": {
+    "texte": "Lune d'avril ne passe pas sans gelée.",
+    "date": "04-18",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-19": {
+    "texte": "À la Sainte-Léonide, chaque blé pousse rapide.",
+    "date": "04-19",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-20": {
+    "texte": "À la Saint-Théodore, fleurit chaque bouton d'or.",
+    "date": "04-20",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-21": {
+    "texte": "Tel temps à la Saint-Anselme, tel temps pendant une semaine.",
+    "date": "04-21",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-22": {
+    "texte": "Pluie le jour de Sainte-Opportune, ni cerises ni prunes.",
+    "date": "04-22",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-23": {
+    "texte": "Quand il pleut le jour de Saint-Georges, sur cent cerises on a quatorze.",
+    "date": "04-23",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-24": {
+    "texte": "Si trente et un jour avril avait, personne ne s'en plaindrait.",
+    "date": "04-24",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-25": {
+    "texte": "Au mois d'avril, plante l'oignon comme un fil.",
+    "date": "04-25",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-26": {
+    "texte": "Avril a trente jours, s'il pleuvait durant trente-et-un, il n'y aurait mal pour aucun.",
+    "date": "04-26",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-27": {
+    "texte": "À la Sainte-Zita, le froid ne dure pas.",
+    "date": "04-27",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-28": {
+    "texte": "À la Saint-Vital, pluie et gel font tout le mal.",
+    "date": "04-28",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "04-29": {
+    "texte": "Caprices d'avril font tomber les fleurs, et trembler les laboureurs.",
+    "date": "04-29",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "04-30": {
+    "texte": "À la Saint-Robert, tout arbre est vert.",
+    "date": "04-30",
+    "mois": "avril",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-avril/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-01": {
+    "texte": "Au premier mai, fleurit le bon muguet.",
+    "date": "05-01",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": false,
+    "statut": "a_relire",
+    "note_revision": "Source : rubrique du 1er mai"
+  },
+  "05-02": {
+    "texte": "Mai sans rose, rend l'âme morose.",
+    "date": "05-02",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "05-03": {
+    "texte": "Lorsqu'il pleut le 3 mai, point de noix au noyer.",
+    "date": "05-03",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "05-04": {
+    "texte": "La rosée de mai, fait tout beau ou tout laid.",
+    "date": "05-04",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "05-05": {
+    "texte": "Sainte-Judith, voit pinson au nid.",
+    "date": "05-05",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-06": {
+    "texte": "S'il pleut à la petite Saint-Jean, toute l'année s'en ressent.",
+    "date": "05-06",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-07": {
+    "texte": "Plus mai est chaud, plus l'an vaut.",
+    "date": "05-07",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "05-08": {
+    "texte": "Au jour de Saint-Boniface, toute boue s'efface.",
+    "date": "05-08",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-09": {
+    "texte": "Le mois de mai de l'année, décide la destinée.",
+    "date": "05-09",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "05-10": {
+    "texte": "C'est à la Saint-Antonin, que vend son vin le malin.",
+    "date": "05-10",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-11": {
+    "texte": "Gare s'il gèle à la Sainte-Estelle.",
+    "date": "05-11",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-12": {
+    "texte": "À la Saint-Achille, herbe à pleine faucille.",
+    "date": "05-12",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-13": {
+    "texte": "Passé Saint-Servais, on peut semer.",
+    "date": "05-13",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-14": {
+    "texte": "Saint-Boniface nous ôte la boue, ou il nous en met jusqu'au cou.",
+    "date": "05-14",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-15": {
+    "texte": "À la Saint-Isidore, la dernière gelée.",
+    "date": "05-15",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-16": {
+    "texte": "À la Saint-Honoré, s'il fait gelée le vin diminue de moitié.",
+    "date": "05-16",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-17": {
+    "texte": "S'il tonne au jour de Saint-Pascal, sans grêle ce n'est pas un mal.",
+    "date": "05-17",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-18": {
+    "texte": "Bon fermier à Sainte-Juliette, doit vendre ses poulettes.",
+    "date": "05-18",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-19": {
+    "texte": "Craignez le petit Yvonnet, c'est le pire de tous quand il s'y met.",
+    "date": "05-19",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "05-20": {
+    "texte": "À la Saint-Bernardin, compte tes barriques de vin.",
+    "date": "05-20",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-21": {
+    "texte": "Sel de mai sel du mois, n'enrichit pas le bourgeois.",
+    "date": "05-21",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "05-22": {
+    "texte": "Beau temps du jour Sainte-Emilie, donne du fruit à la folie.",
+    "date": "05-22",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-23": {
+    "texte": "À la Saint-Didier soleil orgueilleux, nous annonce un été joyeux.",
+    "date": "05-23",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-24": {
+    "texte": "Après Sainte-Angèle, le jardinier ne craint plus le gel.",
+    "date": "05-24",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-25": {
+    "texte": "Quand la Saint-Urbain est passée, le vigneron est rassuré.",
+    "date": "05-25",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-26": {
+    "texte": "Soleil à la Saint-Bérengère, présage d'un bel été et hiver.",
+    "date": "05-26",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-27": {
+    "texte": "À la Saint-Ildevert, est mort tout arbre qui n'est point vert.",
+    "date": "05-27",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-28": {
+    "texte": "Soleil de Saint-Germain, nous promet du bon vin.",
+    "date": "05-28",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-29": {
+    "texte": "Le jour de Saint-Maximin, s'embaume le jasmin.",
+    "date": "05-29",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "05-30": {
+    "texte": "Si le dicton dit vrai, méchante femme s'épouse en mai.",
+    "date": "05-30",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "05-31": {
+    "texte": "Pluie de Sainte-Pétronille, change raisin en grapilles.",
+    "date": "05-31",
+    "mois": "mai",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-mai/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-01": {
+    "texte": "Bon soleil de juin n’a jamais ruiné personne.",
+    "date": "06-01",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire",
+    "note_revision": "Source : rubrique du 1er juin"
+  },
+  "06-02": {
+    "texte": "Saint-Marcellin, bon pour l'eau, bon pour le vin.",
+    "date": "06-02",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-03": {
+    "texte": "Beau temps en juin, abondance de grain.",
+    "date": "06-03",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "06-04": {
+    "texte": "En juin, brume obscure, trois jours seulement dure.",
+    "date": "06-04",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "06-05": {
+    "texte": "Qui en juin se porte bien, au temps chaud ne craindra rien.",
+    "date": "06-05",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "06-06": {
+    "texte": "La pluie de juin, fait belle avoine et maigre foin.",
+    "date": "06-06",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "06-07": {
+    "texte": "En juin trop de pluie, et le grenier vide s'ennuie.",
+    "date": "06-07",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "06-08": {
+    "texte": "Quand il pleut le jour de Saint-Médard, le quart des biens est au hasard.",
+    "date": "06-08",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-09": {
+    "texte": "Juin fait pousser le lin, et juillet le rend fin.",
+    "date": "06-09",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "06-10": {
+    "texte": "À la Saint-Landry, s'il tonne restera vide la tonne.",
+    "date": "06-10",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-11": {
+    "texte": "À la Saint-Barnabé, canards potelés.",
+    "date": "06-11",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-12": {
+    "texte": "Abeilles en mai valent un louis d'or, abeilles en juin c'est chance encore.",
+    "date": "06-12",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "06-13": {
+    "texte": "À la Saint-Antoine, les jours croissent du pas d'un moine.",
+    "date": "06-13",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_verifier_date_saison",
+    "note_revision": "Jours croissants à la Saint-Antoine : plausible jusqu’au solstice, mais texte à vérifier."
+  },
+  "06-14": {
+    "texte": "À la Saint-Rufin, cerises à plein jardin.",
+    "date": "06-14",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-15": {
+    "texte": "À la Saint-Augustin, le soleil a grillé le serpolet et le thym.",
+    "date": "06-15",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-16": {
+    "texte": "Si le jour de Saint-Fargeau la lune se fait dans l'eau, le reste du mois est beau.",
+    "date": "06-16",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-17": {
+    "texte": "Soleil à la Saint-Hervé, fait présager d'un bel été.",
+    "date": "06-17",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-18": {
+    "texte": "Pluie de Saint-Léonce, pour trente jours s'annonce.",
+    "date": "06-18",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-19": {
+    "texte": "Quand il pleut le jour de Saint-Gervais, il pleut quarante jours après.",
+    "date": "06-19",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-20": {
+    "texte": "Pluie d'orage à la Saint-Sylvère, c'est beaucoup de vin dans le verre.",
+    "date": "06-20",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-21": {
+    "texte": "Les récoltes auront trop froid, s'il fait du vent à Saint-Leufroy.",
+    "date": "06-21",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-22": {
+    "texte": "À la Saint-Alban, on peut poser ses vêtements.",
+    "date": "06-22",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-23": {
+    "texte": "Le sage dit qu'à la Sainte-Audrey, mieux vaut suer que grelotter.",
+    "date": "06-23",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-24": {
+    "texte": "Du jour de Saint-Jean la pluie fait la noisette pourrie.",
+    "date": "06-24",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-25": {
+    "texte": "S'il fait beau à la Saint-Guillaume, tu auras du blé plus que de chaume.",
+    "date": "06-25",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-26": {
+    "texte": "En juin trop de pluie, le jardinier s'ennuie.",
+    "date": "06-26",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "06-27": {
+    "texte": "S'il pleut en juin, le jardinier ronge son poing.",
+    "date": "06-27",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "06-28": {
+    "texte": "Le jour de la Saint-Irénée, c'est l'un des plus beaux de l'année.",
+    "date": "06-28",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "06-29": {
+    "texte": "S’il pleut la veille de la Saint-Pierre, la vigne est réduite au tiers.",
+    "date": "06-29",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": true,
+    "statut": "source_date_documentee_a_relire",
+    "note_revision": "Conservé mais la veille est le 28 juin : date du dicton à confirmer"
+  },
+  "06-30": {
+    "texte": "En fin juin vent du soir, pour le blé bon espoir.",
+    "date": "06-30",
+    "mois": "juin",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juin/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-01": {
+    "texte": "Premier juillet pluvieux, les jours suivants douteux.",
+    "date": "07-01",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire",
+    "note_revision": "Source : rubrique du 1er juillet"
+  },
+  "07-02": {
+    "texte": "S'il pleut à la Visitation, pluie à discrétion.",
+    "date": "07-02",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-03": {
+    "texte": "À Saint Anatole, confitures dans la casserole !",
+    "date": "07-03",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.commedesmots.com/dictons-du-mois-de-juillet/",
+    "saint_mentionne": true,
+    "statut": "source_date_documentee_a_relire",
+    "note_revision": "Évite un dicton sur les jours les plus courts en juillet"
+  },
+  "07-04": {
+    "texte": "Pour la Sainte-Berthe, se cueille l'amande verte.",
+    "date": "07-04",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-05": {
+    "texte": "Si le début de juillet est pluvieux, le restant du mois sera douteux.",
+    "date": "07-05",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-06": {
+    "texte": "Jamais en juillet sécheresse, n'a causé la moindre détresse.",
+    "date": "07-06",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-07": {
+    "texte": "Quand à Saint-Raoul le soleil brille, c'est le moissonneur qui grille.",
+    "date": "07-07",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-08": {
+    "texte": "À la Saint-Edgar, on entend du coucou le dernier chant.",
+    "date": "07-08",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-09": {
+    "texte": "Avec Sainte-Procule, arrive la canicule.",
+    "date": "07-09",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-10": {
+    "texte": "Pluie du dix juillet, mouille sept fois du moissonneur le bonnet.",
+    "date": "07-10",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-11": {
+    "texte": "Rosée du jour de Saint-Savin, est, dit-on, rosée de vin.",
+    "date": "07-11",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-12": {
+    "texte": "Chaud juillet sur frais juin, peu de blé mais bon vin.",
+    "date": "07-12",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-13": {
+    "texte": "Quand reviendra la Saint-Henri, tu planteras ton céleri.",
+    "date": "07-13",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-14": {
+    "texte": "Pluie du matin, en juillet est bonne au vin.",
+    "date": "07-14",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-15": {
+    "texte": "Juillet sans orage, famine au village.",
+    "date": "07-15",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-16": {
+    "texte": "Qui veut bon navet, le sème en juillet.",
+    "date": "07-16",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-17": {
+    "texte": "À la Saint-Alexis, foin occis.",
+    "date": "07-17",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire",
+    "note_revision": "Doublon avec 02-17"
+  },
+  "07-18": {
+    "texte": "En juillet mois d'abondance, le pauvre a toujours sa pitance.",
+    "date": "07-18",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-19": {
+    "texte": "À la Saint-Arsène, met au sec tes graines.",
+    "date": "07-19",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-20": {
+    "texte": "Autour de la Sainte-Marguerite, longue pluie est maudite.",
+    "date": "07-20",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-21": {
+    "texte": "S'il pleut le jour de Saint-Victor, la récolte n'est pas d'or.",
+    "date": "07-21",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-22": {
+    "texte": "À la Saint-Madeleine, la noisette quitte sa gaine.",
+    "date": "07-22",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-23": {
+    "texte": "Nuages de la Sainte-Brigitte, par le soleil sont chassés vite.",
+    "date": "07-23",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-24": {
+    "texte": "À la Sainte-Christine, les blés perdent leurs racines.",
+    "date": "07-24",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-25": {
+    "texte": "Si Saint-Jacques est serein, l'hiver sera dû et serein.",
+    "date": "07-25",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-26": {
+    "texte": "De Sainte-Anne à Saint-Laurent, plante des raves en tout temps.",
+    "date": "07-26",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-27": {
+    "texte": "Pour leur fête souvent, les sept dormants redressent le temps.",
+    "date": "07-27",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "07-28": {
+    "texte": "À la Saint-Samson, le temps est bon.",
+    "date": "07-28",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-29": {
+    "texte": "Mauvais temps le jour de Sainte-Marthe, n'est rien, car il faut qu'il parte.",
+    "date": "07-29",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-30": {
+    "texte": "À la Sainte-Juliette, l'été est en fête.",
+    "date": "07-30",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "07-31": {
+    "texte": "Chaleur du jour de Saint-Germain, met à tous le pain dans la main.",
+    "date": "07-31",
+    "mois": "juillet",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-juillet/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-01": {
+    "texte": "Quand il pleut en août, il pleut du miel et du vin.",
+    "date": "08-01",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire",
+    "note_revision": "Source : rubrique du 1er août"
+  },
+  "08-02": {
+    "texte": "Si le jour de Saint-Julien est trouble, il met le vin au double.",
+    "date": "08-02",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "source_date_documentee_a_relire",
+    "note_revision": "Évite un dicton sur la glace en août"
+  },
+  "08-03": {
+    "texte": "Tels les trois premiers jours d'août, tel le temps de l'automne.",
+    "date": "08-03",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-04": {
+    "texte": "Le mois d'août donne le goût.",
+    "date": "08-04",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-05": {
+    "texte": "Jamais d'août la sécheresse, n'amènera la richesse.",
+    "date": "08-05",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-06": {
+    "texte": "Un mois d'août sans rosée donne une mauvaise année.",
+    "date": "08-06",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-07": {
+    "texte": "Le mois d'août est toujours chaud, quand le premier de l'an est beau.",
+    "date": "08-07",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-08": {
+    "texte": "À la Saint-Dominique, te plains pas si le soleil pique.",
+    "date": "08-08",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-09": {
+    "texte": "Ce qu'août ne mûrit pas, ce n'est pas août qui le fera.",
+    "date": "08-09",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-10": {
+    "texte": "À Saint-Antoine grande froidure, à Saint-Laurent grands chauds ne durent.",
+    "date": "08-10",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-11": {
+    "texte": "Si, le jour de Sainte-Claire, la journée est chaude et claire, comptez sur les fruits à couteau, à coup sûr ils seront beaux.",
+    "date": "08-11",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-12": {
+    "texte": "Quiconque en août s'endormira, en janvier s'en repentira.",
+    "date": "08-12",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-13": {
+    "texte": "Le temps du 13 août, dure quatre jours.",
+    "date": "08-13",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-14": {
+    "texte": "À la Saint-Eusèbe, ponte de poule est faible.",
+    "date": "08-14",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-15": {
+    "texte": "Quand il pleut à l'Assomption, on a des pommes de terre et du regain.",
+    "date": "08-15",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-16": {
+    "texte": "De Saint-Roch la grande chaleur, prépare du vin la couleur.",
+    "date": "08-16",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-17": {
+    "texte": "À la Saint-Hyacinthe, on peut semer sans crainte.",
+    "date": "08-17",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-18": {
+    "texte": "À la Sainte-Hélène, la noix est pleine et le cerneau se met dans l'eau.",
+    "date": "08-18",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-19": {
+    "texte": "Quand août est pluvieux, août est radieux.",
+    "date": "08-19",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-20": {
+    "texte": "À la Saint-Bernard, fauche le pré.",
+    "date": "08-20",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-21": {
+    "texte": "Je suis le mois d'août où nul loisir on ne peut prendre ou séjourner, mais faucher faner par plaisir, mettre en grange, battre et vanner.",
+    "date": "08-21",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-22": {
+    "texte": "Belettes blanches de la Saint-Symphorien, annoncent que l'hiver est en chemin.",
+    "date": "08-22",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-23": {
+    "texte": "La nuit d'août, trompe les sages et les fous.",
+    "date": "08-23",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-24": {
+    "texte": "À la Saint-Barthélémy, l'échelle au pommi (er).",
+    "date": "08-24",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-25": {
+    "texte": "S'il fait beau temps pendant la lune de Saint-Louis, tout le monde s'en réjouit.",
+    "date": "08-25",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-26": {
+    "texte": "À la Saint-Césaire, la dernière forte chaleur en l'air.",
+    "date": "08-26",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-27": {
+    "texte": "Soleil rouge en août, c'est de la pluie partout.",
+    "date": "08-27",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "08-28": {
+    "texte": "C'est comme s'il pleuvait du vin, fine pluie à Saint-Augustin.",
+    "date": "08-28",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-29": {
+    "texte": "La fontaine de Sainte-Sabine de tout mal affine (guérit).",
+    "date": "08-29",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-30": {
+    "texte": "À la Saint-Fiacre soleil ardent, pour huit jours encore du beau temps.",
+    "date": "08-30",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "08-31": {
+    "texte": "En août et en vendanges, il n'y a ni fêtes ni dimanches.",
+    "date": "08-31",
+    "mois": "août",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-aout/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-01": {
+    "texte": "Pluie de septembre, joie du paysan.",
+    "date": "09-01",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire",
+    "note_revision": "Source : rubrique du 1er septembre"
+  },
+  "09-02": {
+    "texte": "Septembre se nomme, le mois de l'automne.",
+    "date": "09-02",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-03": {
+    "texte": "À la Saint-Grégoire, il faut tailler la vigne pour boire.",
+    "date": "09-03",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-04": {
+    "texte": "Quand il pleut pour les quatre temps, il faut piquer les boeufs et les juments.",
+    "date": "09-04",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-05": {
+    "texte": "Septembre humide, pas de tonneau vide.",
+    "date": "09-05",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-06": {
+    "texte": "Le vent qui domine aux Quatre Temps, dominera trois mois.",
+    "date": "09-06",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-07": {
+    "texte": "À la Saint-Cloud sème ton blé, car ce jour vaut du fumier.",
+    "date": "09-07",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-08": {
+    "texte": "Le temps de la nativité, dure tout un mois sans variété.",
+    "date": "09-08",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-09": {
+    "texte": "Septembre emporte les ponts, ou tarit les fontaines.",
+    "date": "09-09",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-10": {
+    "texte": "À la Sainte-Inès, travaille sans cesse.",
+    "date": "09-10",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-11": {
+    "texte": "Tu peux semer sans crainte, quand arrive la Saint-Hyacinthe.",
+    "date": "09-11",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-12": {
+    "texte": "En septembre si tu es prudent, achète grains et vêtements.",
+    "date": "09-12",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-13": {
+    "texte": "Le coq en septembre chantant la matinée, annonce une abondante rosée.",
+    "date": "09-13",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-14": {
+    "texte": "À la Sainte-Croix, cueille les pommes et gaule les noix.",
+    "date": "09-14",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-15": {
+    "texte": "La rosée de Saint-Albin, est, dit-on, rosée de vin.",
+    "date": "09-15",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-16": {
+    "texte": "Bel automne vient plus souvent que beau printemps.",
+    "date": "09-16",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-17": {
+    "texte": "Saint-Lambert pluvieux, neuf jours dangereux.",
+    "date": "09-17",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-18": {
+    "texte": "L'hirondelle en septembre abandonne le ciel refroidi de l'automne.",
+    "date": "09-18",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-19": {
+    "texte": "Qui sème à la Saint-Janvier, de l'an récolte le premier.",
+    "date": "09-19",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-20": {
+    "texte": "Gelée blanche de Saint-Eustache, grossit le raisin qui tache.",
+    "date": "09-20",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-21": {
+    "texte": "Quand il pleut à la Saint-Matthieu, fais coucher tes vaches et tes bœufs.",
+    "date": "09-21",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-22": {
+    "texte": "Sème tes blés à la Saint-Maurice, tu en auras à ton caprice.",
+    "date": "09-22",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-23": {
+    "texte": "Orages de septembre, neiges de décembre.",
+    "date": "09-23",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-24": {
+    "texte": "En septembre, la bruine, est toujours bonne à la vigne.",
+    "date": "09-24",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-25": {
+    "texte": "Brouillards d'automne, beau temps nous donnent.",
+    "date": "09-25",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-26": {
+    "texte": "Priez Saint-Côme et Saint-Damien, vous vous porterez toujours bien.",
+    "date": "09-26",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-27": {
+    "texte": "Pluie de septembre travaille, à la vigne et à la semaille.",
+    "date": "09-27",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-28": {
+    "texte": "Septembre en sa tournure, de mars fait la figure.",
+    "date": "09-28",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "09-29": {
+    "texte": "À la Saint-Michel, le lait de vache monte au ciel ; en avril, il descend comme une rivière.",
+    "date": "09-29",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "09-30": {
+    "texte": "À la Saint-Jérôme, hoche tes pommes.",
+    "date": "09-30",
+    "mois": "septembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-septembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-01": {
+    "texte": "Octobre tout en bruine annonce hiver de ruine.",
+    "date": "10-01",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": false,
+    "statut": "a_relire",
+    "note_revision": "Source : rubrique du 1er octobre"
+  },
+  "10-02": {
+    "texte": "À la Saint-Léger, il faut se purger.",
+    "date": "10-02",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-03": {
+    "texte": "À la Saint-Gérard, les noix sont mûres pour toi et pour moi.",
+    "date": "10-03",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-04": {
+    "texte": "Sème le jour de Saint-François, pour avoir du grain de poids.",
+    "date": "10-04",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-05": {
+    "texte": "À la Saint-Placide, le verger est vide.",
+    "date": "10-05",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-06": {
+    "texte": "Le blé semé le jour de Saint-Bruno devient noir.",
+    "date": "10-06",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-07": {
+    "texte": "À la Saint-Serge, achetez vos habits de serge.",
+    "date": "10-07",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-08": {
+    "texte": "Belle gelée d'octobre, rend le vigneron beaucoup plus sobre.",
+    "date": "10-08",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "10-09": {
+    "texte": "S'il pleut le jour de Saint-Denis, tout l'hiver aura de la pluie.",
+    "date": "10-09",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-10": {
+    "texte": "Temps pluvieux à la Sainte-Ghislaine, la fin du mois s'annonce vilaine.",
+    "date": "10-10",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-11": {
+    "texte": "À la Saint-Firmin, l'hiver est en chemin.",
+    "date": "10-11",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-12": {
+    "texte": "Saint-Wilfrid ensoleillé, deux jours plus tard emmitouflé.",
+    "date": "10-12",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-13": {
+    "texte": "Brouillards d'octobre et pluvieux novembre, font bon décembre.",
+    "date": "10-13",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "10-14": {
+    "texte": "Beaucoup de pluie en octobre, beaucoup de vent en décembre.",
+    "date": "10-14",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "10-15": {
+    "texte": "Quand octobre prend sa fin, dans la cuve est le raisin.",
+    "date": "10-15",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "10-16": {
+    "texte": "Coupe ton chou à la Saint-Gall, en hiver c'est un vrai régal.",
+    "date": "10-16",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-17": {
+    "texte": "Si octobre est chaud, février sera froid.",
+    "date": "10-17",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "10-18": {
+    "texte": "À la Saint-Luc la pluie du vallon, fait de la neige sur le mont.",
+    "date": "10-18",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-19": {
+    "texte": "Pour la Saint-René, des vêtements chauds tu remets.",
+    "date": "10-19",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-20": {
+    "texte": "Octobre glacé, fait vermine trépasser.",
+    "date": "10-20",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "10-21": {
+    "texte": "À la Sainte-Ursule, le temps parfois est un petit printemps.",
+    "date": "10-21",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-22": {
+    "texte": "À la Saint-Vallier, faut qu'il y ait du bois au bûcher.",
+    "date": "10-22",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-23": {
+    "texte": "À la Saint-Séverin, chauffe tes reins.",
+    "date": "10-23",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire",
+    "note_revision": "Doublon avec 11-27"
+  },
+  "10-24": {
+    "texte": "À la Saint-Raphaël, la chaleur monte au ciel.",
+    "date": "10-24",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-25": {
+    "texte": "Saint-Crépin la mort aux mouches, elles tombent sans qu'on y touche.",
+    "date": "10-25",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-26": {
+    "texte": "À la Saint-Amand, sont mûrs les glands.",
+    "date": "10-26",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-27": {
+    "texte": "À la Sainte-Antoinette, la neige s'apprête.",
+    "date": "10-27",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-28": {
+    "texte": "À la Saint-Remi, perdreau vaut perdrix.",
+    "date": "10-28",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-29": {
+    "texte": "Neige le jour de Saint-Narcisse, pour le blé est un bénéfice.",
+    "date": "10-29",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "10-30": {
+    "texte": "Quand octobre prend sa fin, dans la cave est le vin.",
+    "date": "10-30",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "10-31": {
+    "texte": "À la Saint-Quentin, cheminée allumée tu seras bien.",
+    "date": "10-31",
+    "mois": "octobre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-octobre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-01": {
+    "texte": "Vent de Toussaint, terreur de marin.",
+    "date": "11-01",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire",
+    "note_revision": "Source : rubrique du 1er novembre"
+  },
+  "11-02": {
+    "texte": "Novembre, Toussaint le commande, Saint-André le voit descendre.",
+    "date": "11-02",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-03": {
+    "texte": "Brouillard en novembre, l'hiver sera tendre.",
+    "date": "11-03",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-04": {
+    "texte": "La Toussaint venue, rentre la charrue.",
+    "date": "11-04",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-05": {
+    "texte": "Le cinq tu sauras, quel mois tu auras.",
+    "date": "11-05",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-06": {
+    "texte": "À la Sainte-Mélanie de la pluie n'en veux mie.",
+    "date": "11-06",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-07": {
+    "texte": "À la Saint-Ernest, abats les pommes qui te restent.",
+    "date": "11-07",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-08": {
+    "texte": "Grand soleil petit vent, petit soleil grand vent.",
+    "date": "11-08",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-09": {
+    "texte": "Quand en automne il a tonné, l'hiver est avorté.",
+    "date": "11-09",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-10": {
+    "texte": "Soleil rouge le matin, fait trembler le marin.",
+    "date": "11-10",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-11": {
+    "texte": "À la Saint-Martin, tout vieux boit du vin, ensuite, en boit qui en a.",
+    "date": "11-11",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-12": {
+    "texte": "Temps sanguin, annonce pluie du lendemain.",
+    "date": "11-12",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-13": {
+    "texte": "À la Saint-Brice le temps, sera celui du jour de l'An.",
+    "date": "11-13",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-14": {
+    "texte": "Si en novembre il tonne, l'année suivante sera bonne.",
+    "date": "11-14",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-15": {
+    "texte": "Le jour de la Saint-Albert, la corneille cache ses pattes dans le blé.",
+    "date": "11-15",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-16": {
+    "texte": "Nuées de septembre, pluie de novembre, gel en décembre.",
+    "date": "11-16",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.dicocitations.com/dicton_jour/320.php",
+    "saint_mentionne": false,
+    "statut": "source_date_documentee_a_relire",
+    "note_revision": "Date explicite, remplace l’équinoxe en novembre"
+  },
+  "11-17": {
+    "texte": "À la Sainte-élizabeth, tout ce qui porte fourrure n'est point bête.",
+    "date": "11-17",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-18": {
+    "texte": "Gelée de novembre, adieu l'herbe tendre.",
+    "date": "11-18",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-19": {
+    "texte": "À la Saint-Tanguy, le temps est toujours gris.",
+    "date": "11-19",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-20": {
+    "texte": "Entre la Toussaint et l'Avent, attends-toi à pluie et vent.",
+    "date": "11-20",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-21": {
+    "texte": "Quelque temps qu'il fasse en novembre, commence le feu dans la chambre.",
+    "date": "11-21",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "11-22": {
+    "texte": "Pour Sainte-Cécile, chaque haricot en fait mille.",
+    "date": "11-22",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-23": {
+    "texte": "À la fête de Saint-Clément, cesse, dans tous les cas, de semer le froment.",
+    "date": "11-23",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-24": {
+    "texte": "À la Sainte-Flora, plus rien ne fleurira.",
+    "date": "11-24",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-25": {
+    "texte": "À la Sainte-Catherine, on dit la neige voisine.",
+    "date": "11-25",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-26": {
+    "texte": "À la Sainte-Delphine, mets ton manteau à pèlerine.",
+    "date": "11-26",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-27": {
+    "texte": "À la Saint-Séverin, la neige est en chemin.",
+    "date": "11-27",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://monjardinmamaison.maison-travaux.fr/mon-jardin-ma-maison/actualites-jardin/que-signifie-dicton-saint-severin-neige-chemin-579771.html",
+    "saint_mentionne": true,
+    "statut": "source_date_documentee_a_relire",
+    "note_revision": "Variante propre au 27 novembre"
+  },
+  "11-28": {
+    "texte": "À la Saint-Sosthène, il y a des chrysanthèmes.",
+    "date": "11-28",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-29": {
+    "texte": "À la Saint-Saturnin, l'hiver est pour demain.",
+    "date": "11-29",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "11-30": {
+    "texte": "À la Saint-André, quiconque ait porc, qu'il lui donne sur le poil (qu'il le tue).",
+    "date": "11-30",
+    "mois": "novembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-novembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-01": {
+    "texte": "Décembre, le mois de l’Avent, c’est pluie ou vent.",
+    "date": "12-01",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire",
+    "note_revision": "Source : rubrique du 1er décembre"
+  },
+  "12-02": {
+    "texte": "Décembre, Toussaint le commande, Saint-André le voit descendre.",
+    "date": "12-02",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-03": {
+    "texte": "Décembre prend, il ne rend.",
+    "date": "12-03",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-04": {
+    "texte": "Qui est Sainte-Barbe, qui est Noël, qui est Noël, qui est l'an.",
+    "date": "12-04",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-05": {
+    "texte": "Le tonnerre en décembre annonce pour l'an qui vient, aux bêtes et aux gens, abondance de biens.",
+    "date": "12-05",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-06": {
+    "texte": "Neige à la Saint-Nicolas donne froid pour trois mois.",
+    "date": "12-06",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-07": {
+    "texte": "À la Saint-Ambroise, du froid pour huit jours.",
+    "date": "12-07",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-08": {
+    "texte": "Jour de l'Immaculée, ne passe jamais sans gelée.",
+    "date": "12-08",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-09": {
+    "texte": "De Sainte-Léocadie à Sainte-Nicaise, les gelées naissent.",
+    "date": "12-09",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-10": {
+    "texte": "À la Sainte-Julie, le soleil ne quitte pas son lit.",
+    "date": "12-10",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-11": {
+    "texte": "Tel temps à la Saint-Daniel, même temps à Noël.",
+    "date": "12-11",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-12": {
+    "texte": "À la Saint-Corentin, le plein hiver glace le chemin.",
+    "date": "12-12",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-13": {
+    "texte": "Les jours après la Sainte-Luce, diffèrent du saut d'une puce.",
+    "date": "12-13",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-14": {
+    "texte": "Quand en hiver est été mais en été l'hivernée, cette contrariété ne fit jamais bonne année.",
+    "date": "12-14",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-15": {
+    "texte": "À la Saint-Ninon, décembre trop beau, été dans l'eau.",
+    "date": "12-15",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-16": {
+    "texte": "Le mois de l'Avent est de pluie et de vent, tire ton bonnet jusqu'aux dents.",
+    "date": "12-16",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-17": {
+    "texte": "Quand secs sont les Avents, abondant sera l'an.",
+    "date": "12-17",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-18": {
+    "texte": "À la Saint-Gatien, Le temps ne vaut rien.",
+    "date": "12-18",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-19": {
+    "texte": "Décembre aux pieds blancs s'en vient : An de neige est an de bien.",
+    "date": "12-19",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-20": {
+    "texte": "Au vingt de Noël, les jours rallongent d'un pas d'hirondelle.",
+    "date": "12-20",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-21": {
+    "texte": "À la Saint-Thomas, les jours sont au plus bas.",
+    "date": "12-21",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-22": {
+    "texte": "Décembre trop beau, été dans l'eau.",
+    "date": "12-22",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-23": {
+    "texte": "À la Saint-évariste, jour de pluie, jour triste.",
+    "date": "12-23",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-24": {
+    "texte": "Beau temps à Sainte-Adèle est un cadeau du ciel.",
+    "date": "12-24",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-25": {
+    "texte": "Noël au perron, Pâques aux tisons.",
+    "date": "12-25",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-26": {
+    "texte": "À la Saint-Étienne pas de vent, pour le vin c'est excellent.",
+    "date": "12-26",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-27": {
+    "texte": "Les jours entre Noël et les Rois, indiquent le temps des douze mois.",
+    "date": "12-27",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-28": {
+    "texte": "S'il neige à la Sainte-Eléonore, Les récoltes seront d'or.",
+    "date": "12-28",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-29": {
+    "texte": "Les froids de Saint-Evroult sont des froids de loup.",
+    "date": "12-29",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  },
+  "12-30": {
+    "texte": "Quand il tonne hors saison, pluie et neige sans raison.",
+    "date": "12-30",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": false,
+    "statut": "a_relire"
+  },
+  "12-31": {
+    "texte": "Saint-Sylvestre ne peut être qu'une fois l'an, c'est la veille du premier de l'an.",
+    "date": "12-31",
+    "mois": "décembre",
+    "source": "Mon-Poème, dictons classés par jour",
+    "url": "https://www.mon-poeme.fr/dictons-mois-decembre/",
+    "saint_mentionne": true,
+    "statut": "a_relire"
+  }
+}
