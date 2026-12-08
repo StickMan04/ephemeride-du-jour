@@ -525,7 +525,7 @@ smtp_host = os.getenv("SMTP_HOST", "").strip()
 smtp_user = os.getenv("SMTP_USER", "").strip()
 smtp_password = os.getenv("SMTP_PASSWORD", "").strip()
 email_to = os.getenv("EMAIL_TO", "").strip()
-smtp_port = int(os.getenv("SMTP_PORT", "587"))
+smtp_port = int(os.getenv("SMTP_PORT") or "587")
 if smtp_host and smtp_user and smtp_password and email_to:
     recipients = [item.strip() for item in email_to.split(",") if item.strip()]
     try:
