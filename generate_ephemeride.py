@@ -150,20 +150,64 @@ def normaliser_saint(name):
 
 
 def history_event():
+    """Priorité à la sélection éditoriale de Wikipédia, puis API générale."""
+    page = (
+        "https://fr.wikipedia.org/wiki/Wikipédia:Éphéméride/"
+        f"{TODAY.day}_{FR_MONTHS[TODAY.month - 1]}"
+    )
+    try:
+        response = requests.get(page, headers=HEADERS, timeout=20)
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text, "html.parser")
+        body = soup.select_one(".mw-parser-output") or soup
+        events = []
+        for li in body.find_all("li"):
+            text = " ".join(li.get_text(" ", strip=True).split())
+            match = re.match(r"^(\d{3,4})\s*:\s*(.+)", text)
+            if not match:
+                continue
+            year = int(match.group(1))
+            description = re.sub(r"\s*\(photo\)\.?$", "", match.group(2), flags=re.I).strip().rstrip(".")
+            if year > TODAY.year - 20 or not (25 <= len(description) <= 450):
+                continue
+            link = page
+            for a in li.find_all("a", href=True):
+                href = a["href"]
+                if href.startswith("/wiki/") and not re.match(r"^\d{3,4}$", a.get_text(strip=True)):
+                    link = "https://fr.wikipedia.org" + href
+                    break
+            events.append((year, description, link))
+        if events:
+            # Choix stable, éditorialement présélectionné. Rotation annuelle.
+            year, description, link = events[TODAY.year % len(events)]
+            print(f"Histoire: sélection éditoriale Wikipédia ({year})")
+            return f"En {year}, {description}.", link
+        print("Histoire: sélection éditoriale indisponible ou vide")
+    except Exception as exc:
+        print(f"Histoire: sélection éditoriale inaccessible: {type(exc).__name__}")
+
+    # Repli : API générale, avec filtre d'ancienneté et exclusions simples.
     try:
         url = f"https://fr.wikipedia.org/api/rest_v1/feed/onthisday/events/{TODAY.month:02d}/{TODAY.day:02d}"
-        events = get_json(url).get("events", [])
-        if events:
-            item = events[TODAY.year % len(events)]
+        items = get_json(url).get("events", [])
+        candidates = []
+        for item in items:
+            year = item.get("year")
             text = item.get("text", "").strip().rstrip(".")
-            year = item.get("year", "")
+            if not isinstance(year, int) or year > TODAY.year - 20 or len(text) < 45:
+                continue
+            if re.search(r"\b(annonce|déclare|tweet|réseaux sociaux)\b", text, re.I):
+                continue
             pages = item.get("pages") or [{}]
             link = pages[0].get("content_urls", {}).get("desktop", {}).get("page", "")
-            if text:
-                return f"En {year}, {text}.", link
+            candidates.append((year, text, link))
+        if candidates:
+            year, text, link = candidates[TODAY.year % len(candidates)]
+            print(f"Histoire: repli API Wikipédia ({year})")
+            return f"En {year}, {text}.", link
     except Exception as exc:
-        print(f"Événement historique: failed: {exc}")
-    return "Aucun événement historique n’a pu être récupéré.", ""
+        print(f"Histoire: repli API inaccessible: {type(exc).__name__}")
+    return "Aucun événement historique vérifié disponible aujourd’hui.", ""
 
 
 def un_celebrations():
