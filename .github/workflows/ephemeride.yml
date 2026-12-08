@@ -36,12 +36,9 @@ jobs:
         run: |
           LOCAL_HOUR=$(TZ=Europe/Paris date +%H)
           TODAY=$(TZ=Europe/Paris date +%F)
-          ARCHIVE_FILE="docs/archives/$TODAY.html"
-          echo "Event: ${{ github.event_name }}"
-          echo "Paris time: $(TZ=Europe/Paris date +%H:%M)"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
-          elif [ "$LOCAL_HOUR" = "05" ] && [ ! -f "$ARCHIVE_FILE" ]; then
+          elif [ "$LOCAL_HOUR" = "05" ] && [ ! -f "docs/archives/$TODAY.html" ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
             echo "run=false" >> "$GITHUB_OUTPUT"
@@ -80,8 +77,12 @@ jobs:
             echo "No generated changes to publish."
           else
             git commit -m "Ephemeride $(TZ=Europe/Paris date +%F)"
+            # The generator may modify other tracked files. Stash those
+            # changes before rebase so publication is not blocked.
+            git stash push --include-untracked -m "temporary generated files" || true
             git pull --rebase origin main
             git push origin main
+            echo "Publication GitHub terminee."
           fi
 
       - name: Workflow summary
