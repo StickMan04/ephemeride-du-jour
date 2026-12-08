@@ -352,7 +352,26 @@ full_date = f"{FR_DAYS[TODAY.weekday()]} {TODAY.day} {FR_MONTHS[TODAY.month - 1]
 day_of_year = TODAY.timetuple().tm_yday
 remaining = (date(TODAY.year, 12, 31) - TODAY).days
 dicton = dicton_depuis_mon_poeme() or dictons.get(MD, dictons.get("default", "Chaque jour apporte son enseignement."))
-proverbe = proverbe_depuis_wikisource() or proverbes.get(MD, proverbes.get("default", "À chaque jour suffit sa peine."))
+# La base locale est prioritaire. Wikisource n'est consulté qu'en secours.
+def proverbe_du_jour():
+    entree = proverbes.get(MD)
+    if isinstance(entree, dict):
+        entree = entree.get("texte", "")
+    if isinstance(entree, str) and entree.strip():
+        print("Proverbe: base locale")
+        return entree.strip()
+
+    print("Proverbe: entrée locale absente ou invalide, tentative Wikisource")
+    secours = proverbe_depuis_wikisource()
+    if isinstance(secours, str) and secours.strip():
+        print("Proverbe: secours Wikisource")
+        return secours.strip()
+
+    print("Proverbe: secours final")
+    return "À chaque jour suffit sa peine."
+
+
+proverbe = proverbe_du_jour()
 curiosite = curiosite_du_jour()
 moon_percentage_text = f"{astro['moon_percentage']:.2f}".replace(".", ",")
 
