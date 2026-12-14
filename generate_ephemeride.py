@@ -130,23 +130,63 @@ def sun_and_moon_data():
         }
 
 
-def saint_du_jour():
+def fete_francaise_du_jour():
+    """Fête civile française prioritaire, Nominis en secours."""
+    import json
+    import time
+    from pathlib import Path
+
+    path = ROOT / "data" / "fetes_francaises.json"
     try:
-        data = get_json(
-            "https://nominis.cef.fr/json/saintdujour.php",
-            params={"jour": TODAY.day, "mois": TODAY.month, "annee": TODAY.year},
-        )
-        name = data.get("response", {}).get("saintdujour", {}).get("nom", "").strip()
-        if name:
-            return name
-    except Exception as exc:
-        print(f"Saint du jour: failed: {exc}")
-    return "le saint du jour"
+        records = json.loads(path.read_text(encoding="utf-8"))
+        entry = records.get(MD, {})
+        name = entry.get("nom", "") if isinstance(entry, dict) else entry
+        if isinstance(name, str) and name.strip():
+            print("Fête du jour: calendrier français local")
+            return name.strip()
+    except (OSError, ValueError, TypeError) as exc:
+        print(f"Fête du jour: base locale indisponible: {type(exc).__name__}")
+
+    for attempt in range(3):
+        try:
+            response = get_json(
+                "https://nominis.cef.fr/json/saintdujour.php",
+                params={"jour": TODAY.day, "mois": TODAY.month, "annee": TODAY.year},
+                timeout=20,
+            )
+            name = response.get("response", {}).get("saintdujour", {}).get("nom", "")
+            if isinstance(name, str) and name.strip():
+                print("Fête du jour: Nominis (secours liturgique)")
+                return name.strip()
+            print("Fête du jour: réponse Nominis sans nom")
+        except Exception as exc:
+            print(f"Fête du jour: tentative Nominis {attempt+1}/3: {type(exc).__name__}")
+        if attempt < 2:
+            time.sleep(3)
+
+    print("Fête du jour: toutes les sources indisponibles")
+    return "Fête du jour temporairement indisponible"
+
+
+def saint_du_jour():
+    return fete_francaise_du_jour()
+
+
+def saints():
+    return fete_francaise_du_jour()
+
 
 
 def normaliser_saint(name):
+    """Conserve le titre fourni et n'invente jamais un saint."""
+    if not isinstance(name, str) or not name.strip():
+        return "Fête du jour temporairement indisponible"
+    name = name.strip()
     prefixes = ("saint ", "sainte ", "saints ", "saintes ", "tous les saints", "bienheureux ", "bienheureuse ")
-    return name if name.lower().startswith(prefixes) else f"Saint {name}"
+    if name.lower().startswith(prefixes) or "indisponible" in name.lower():
+        return name
+    return "Saint " + name
+
 
 
 def history_event():
