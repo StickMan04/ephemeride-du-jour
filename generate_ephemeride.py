@@ -250,34 +250,49 @@ def history_event():
     return "Aucun événement historique vérifié disponible aujourd’hui.", ""
 
 
+def extraire_celebrations_onu(html_source, jour, mois):
+    """Extrait les titres, jamais les numéros de résolutions ONU/UNESCO."""
+    soup = BeautifulSoup(html_source, "html.parser")
+    for element in soup(["script", "style", "nav", "footer"]):
+        element.decompose()
+    months = {1: "Jan", 2: "Feb", 3: "Mar", 4: "Apr", 5: "May", 6: "Jun",
+              7: "Jul", 8: "Aug", 9: "Sep", 10: "Oct", 11: "Nov", 12: "Dec"}
+    target = f"{jour:02d} {months[mois]}"
+    lines = [" ".join(line.split()) for line in soup.get_text("\n", strip=True).splitlines()]
+    lines = [line for line in lines if line]
+    date_pattern = re.compile(r"^\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)$", re.I)
+    title_pattern = re.compile(r"^(?:Journée|Semaine|Année)\s+(?:internationale?|mondiale?|des?|de|du|d['’]|pour|contre|\u00ab)", re.I)
+    document_pattern = re.compile(r"^(?:A/RES/|RES/|\d+\s*C/\d+|\d+/\d+|\(?\s*(?:A/RES|ECOSOC|UNESCO))", re.I)
+    results = []
+    for i, line in enumerate(lines):
+        if line.lower() != target.lower():
+            continue
+        # Un titre peut être du texte simple, suivi d'une résolution cliquable.
+        # Ne pas choisir le premier lien rencontré en remontant.
+        for previous in reversed(lines[max(0, i - 12):i]):
+            if date_pattern.fullmatch(previous):
+                break
+            if document_pattern.match(previous) or previous in ("(", ")", "[UNESCO]", "[ONU]"):
+                continue
+            candidate = previous.strip(" ([)")
+            candidate = re.sub(r"\s*\[(?:UNESCO|ONU)\]\s*$", "", candidate, flags=re.I).strip()
+            if title_pattern.match(candidate) and len(candidate) >= 18:
+                if candidate not in results:
+                    results.append(candidate)
+                break
+    return results
+
+
 def un_celebrations():
     url = "https://www.un.org/fr/observances/list-days-weeks"
-    months = {1: "Jan", 2: "Feb", 3: "Mar", 4: "Apr", 5: "May", 6: "Jun", 7: "Jul", 8: "Aug", 9: "Sep", 10: "Oct", 11: "Nov", 12: "Dec"}
-    target = f"{TODAY.day:02d} {months[TODAY.month]}"
     try:
         response = requests.get(url, headers=HEADERS, timeout=30)
         response.raise_for_status()
-        soup = BeautifulSoup(response.text, "html.parser")
-        pattern = re.compile(rf"^\s*{re.escape(target)}\s*$", re.IGNORECASE)
-        found = []
-        for date_node in soup.find_all(string=pattern):
-            current = date_node.previous_element
-            for _ in range(150):
-                if current is None:
-                    break
-                if getattr(current, "name", None) == "a":
-                    label = " ".join(current.get_text(" ", strip=True).split())
-                    href = current.get("href", "")
-                    is_resolution = "RES/" in label.upper() or "UNDOCS" in href.upper() or "DOCS.UN.ORG" in href.upper()
-                    if label and href and not is_resolution and not label.startswith("("):
-                        if label not in found:
-                            found.append(label)
-                        break
-                current = current.previous_element
-        print(f"Célébrations ONU: {len(found)} trouvée(s)")
+        found = extraire_celebrations_onu(response.text, TODAY.day, TODAY.month)
+        print(f"Célébrations ONU: {len(found)} titre(s) valide(s)")
         return found
     except Exception as exc:
-        print(f"Célébrations ONU: failed: {exc}")
+        print(f"Célébrations ONU: récupération impossible: {type(exc).__name__}: {exc}")
         return []
 
 
